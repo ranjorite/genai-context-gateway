@@ -1,0 +1,12 @@
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment & local runtime data
+.env
+data/*.db
+data/*.jsonl
+data/context_store.json
+mlruns/

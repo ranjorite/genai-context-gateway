@@ -1,0 +1,31 @@
+services:
+  neo4j:
+    image: neo4j:2026.05-community
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/neo4jpassword
+      - NEO4J_PLUGINS=["apoc"]
+    volumes:
+      - neo4j_data:/data
+
+  context_gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      - PYTHONPATH=/app/src
+      - DATA_DIR=/app/data
+      - TRACE_LOG_PATH=/app/data/traces.jsonl
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      - neo4j
+
+volumes:
+  neo4j_data:
