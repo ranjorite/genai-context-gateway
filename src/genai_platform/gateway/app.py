@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 from genai_platform.agents.enrichment import SemanticEnrichmentAgent
 from genai_platform.agents.reference_agent import build_reference_agent
 from genai_platform.config import get_settings
+from genai_platform.evals.rag_triad import answer_relevance, claim_level_faithfulness
 from genai_platform.gateway.auth import DEMO_CLIENTS, create_access_token, verify_access_token
 from genai_platform.gateway.chat_ui import CHAT_HTML
 from genai_platform.guardrails.checks import check_input_guardrails
@@ -261,14 +262,28 @@ def create_app(
             telemetry=recorder,
         )
         res = agent.invoke({"query": guard.sanitized_text})
+        citations = res.get("citations", [])
+        rag_doc_ids = [c["doc_id"] for c in citations if c.get("type") == "rag" and c.get("doc_id")]
+        evidence_texts = [
+            ch.text for ch in context_store.chunks if ch.provenance.doc_id in rag_doc_ids
+        ]
+        if any(c.get("type") == "sql" for c in citations) or res.get("intent") == "wait_time":
+            evidence_texts.append(res.get("final_answer", ""))
+
+        faith = claim_level_faithfulness(res.get("final_answer", ""), evidence_texts)
+        relevance = answer_relevance(guard.sanitized_text, res.get("final_answer", ""))
+
         return {
             "actor": sub_id,
             "intent": res.get("intent"),
             "answer": res.get("final_answer"),
             "groundedness_score": res.get("groundedness_score"),
+            "claim_faithfulness": faith.score,
+            "unsupported_claims": faith.unsupported_claims,
+            "answer_relevance": relevance,
             "guardrail_passed": res.get("guardrail_passed"),
             "retry_count": res.get("retry_count", 0),
-            "citations": res.get("citations", []),
+            "citations": citations,
         }
 
     @app.get("/v1/metrics")

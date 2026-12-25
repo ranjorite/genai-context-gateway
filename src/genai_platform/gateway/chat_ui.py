@@ -64,6 +64,8 @@ CHAT_HTML = """<!DOCTYPE html>
     <button type="button" class="sample" onclick="askSample(this.innerText)">What do patient reviews say about Wallace-Hamilton hospital?</button>
     <button type="button" class="sample" onclick="askSample(this.innerText)">How many hospitals are in each state and what do patient reviews say about communication?</button>
     <button type="button" class="sample" onclick="askSample(this.innerText)">What is the current wait time at Wallace-Hamilton hospital?</button>
+    <hr style="border-color:var(--border); width:100%;" />
+    <button type="button" class="sample" onclick="showCompliance()" style="border-color:var(--accent); color:var(--accent);">Check OWASP / NIST Compliance &amp; Metrics</button>
   </aside>
   <main>
     <header>
@@ -88,6 +90,29 @@ CHAT_HTML = """<!DOCTYPE html>
     function askSample(text) {
       document.getElementById("queryInput").value = text;
       document.getElementById("chatForm").requestSubmit();
+    }
+
+    async function showCompliance() {
+      const [client_id, client_secret] = document.getElementById("role").value.split("|");
+      const tokRes = await fetch("/auth/token", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ client_id, client_secret })
+      });
+      const tokData = await tokRes.json();
+      const headers = { "Authorization": "Bearer " + tokData.access_token };
+      const [compRes, metRes] = await Promise.all([
+        fetch("/v1/compliance/report", { headers }),
+        fetch("/v1/metrics", { headers })
+      ]);
+      const comp = await compRes.json();
+      const met = await metRes.json();
+      addMsg(
+        `<strong>OWASP &amp; NIST AI RMF Posture (${comp.actor})</strong><br/>
+         Frameworks: ${(comp.frameworks || []).join(", ")}<br/>
+         Telemetry: ${met.telemetry.total_events} events | avg latency ${met.telemetry.avg_latency_ms} ms | avg groundedness ${met.telemetry.avg_groundedness_score}`,
+        "bot"
+      );
     }
 
     function addMsg(html, cls) {
@@ -146,12 +171,19 @@ CHAT_HTML = """<!DOCTYPE html>
               : `${c.chunk_id} (${c.source})`
         ).join("<br/>");
 
+        const unsupportedHtml = (data.unsupported_claims && data.unsupported_claims.length)
+          ? `<div style="margin-top:4px; color:#f87171;"><strong>Unsupported Claims:</strong> ${data.unsupported_claims.length}</div>`
+          : "";
+
         addMsg(
           `<div>${(data.answer || "").replace(/</g, "&lt;")}</div>
            <div class="meta">
              <span class="badge">intent: ${data.intent}</span>
              <span class="badge">groundedness: ${data.groundedness_score}</span>
+             <span class="badge">faithfulness: ${data.claim_faithfulness}</span>
+             <span class="badge">relevance: ${data.answer_relevance}</span>
              <span class="badge">guardrail: ${data.guardrail_passed}</span>
+             ${unsupportedHtml}
              <div style="margin-top:6px;"><strong>Provenance:</strong><br/>${citeHtml || "None"}</div>
            </div>`,
           "bot"
