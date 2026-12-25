@@ -7,8 +7,10 @@ from pathlib import Path
 from fastapi.testclient import TestClient
 
 from genai_platform.agents.reference_agent import build_reference_agent
+from genai_platform.evals.rag_triad import claim_level_faithfulness, evaluate_rag_triad
 from genai_platform.gateway.app import create_app
 from genai_platform.llm.gateway import FallbackLLMProvider, MockLLMProvider
+from genai_platform.mcp_server import GatewayMCPServer
 from genai_platform.observability.telemetry import TelemetryRecorder
 from genai_platform.rag.hospital_loader import load_hospital_dataset
 from genai_platform.rag.neo4j_store import Neo4jGraphStore
@@ -273,3 +275,67 @@ def test_qa_compliance_report_and_fallback_gateway(tmp_path: Path) -> None:
     res = gw.generate("system", "[c1] Verified hospital context")
     assert res.provider == "mock"
     assert "Verified hospital context" in res.content
+
+
+def test_qa_rag_triad_and_hallucination_detection() -> None:
+    evidence = ["Wallace-Hamilton hospital operates in CO and has clean facilities."]
+    faithful_ans = "Wallace-Hamilton hospital operates in CO and has clean facilities."
+    hallucinated_ans = (
+        "Wallace-Hamilton hospital operates in CO and has clean facilities. "
+        "It also won the Nobel Prize in 2025."
+    )
+
+    f_ok = claim_level_faithfulness(faithful_ans, evidence)
+    assert f_ok.score == 1.0
+    assert f_ok.unsupported_claims == []
+
+    f_bad = claim_level_faithfulness(hallucinated_ans, evidence)
+    assert f_bad.score == 0.5
+    assert len(f_bad.unsupported_claims) == 1
+    assert "Nobel" in f_bad.unsupported_claims[0]
+
+    triad = evaluate_rag_triad(
+        query="Where is Wallace-Hamilton located?",
+        answer=faithful_ans,
+        retrieved_doc_ids=["hospital-0", "review-0"],
+        expected_doc_ids=["hospital-0"],
+        evidence_texts=evidence,
+        expected_keywords=["Wallace-Hamilton", "CO"],
+    )
+    assert triad["context_recall_at_k"] == 1.0
+    assert triad["mrr"] == 1.0
+    assert triad["answer_relevance"] == 1.0
+
+
+def test_qa_mcp_server_tools_and_abac(tmp_path: Path) -> None:
+    import json
+
+    client = _setup_full_app(tmp_path)
+    mcp = GatewayMCPServer(
+        http_client=client,
+        client_id="co-analyst",
+        client_secret="co-analyst-secret",
+    )
+
+    init_res = mcp.handle_request({"jsonrpc": "2.0", "id": 1, "method": "initialize"})
+    assert init_res["result"]["serverInfo"]["name"] == "genai-context-gateway-mcp"
+
+    list_res = mcp.handle_request({"jsonrpc": "2.0", "id": 2, "method": "tools/list"})
+    tool_names = {t["name"] for t in list_res["result"]["tools"]}
+    assert tool_names == {"query_context", "query_sql", "get_wait_times", "compliance_report"}
+
+    sql_res = mcp.handle_request(
+        {
+            "jsonrpc": "2.0",
+            "id": 3,
+            "method": "tools/call",
+            "params": {
+                "name": "query_sql",
+                "arguments": {"sql": "SELECT DISTINCT hospital_state FROM hospitals"},
+            },
+        }
+    )
+    assert sql_res["result"]["isError"] is False
+    payload = json.loads(sql_res["result"]["content"][0]["text"])
+    assert payload["policy_applied"] == "ABAC_STATE_FILTER:CO"
+    assert [r["hospital_state"] for r in payload["rows"]] == ["CO"]
