@@ -1,0 +1,501 @@
+﻿patient_id,date_of_admission,billing_amount,room_number,admission_type,discharge_date,test_results,visit_id,physician_id,payer_id,hospital_id,chief_complaint,treatment_description,primary_diagnosis,visit_status
+0,2022-11-17,37490.98336352819,146,Elective,2022-12-01,Inconclusive,0,102,1,0,,,,DISCHARGED
+1,2023-06-01,47304.06484547511,404,Emergency,,Normal,1,435,4,5,,,,OPEN
+2,2019-01-09,36874.89699661277,292,Emergency,2019-02-08,Normal,2,348,2,6,,,,DISCHARGED
+3,2020-05-02,23303.322092196904,480,Urgent,2020-05-03,Abnormal,3,270,4,15,,,,DISCHARGED
+4,2021-07-09,18086.34418356388,477,Urgent,2021-08-02,Normal,4,106,2,29,Persistent cough and shortness of breath,"Prescribed a combination of inhaled bronchodilators (such as albuterol) and corticosteroids to manage airway inflammation. Conducted pulmonary function tests to assess lung function. Administered antibiotics if a bacterial infection was suspected. Advised lifestyle modifications, including smoking cessation and environmental control.","J45.909 - Unspecified asthma, uncomplicated",DISCHARGED
+5,2020-08-20,22522.363384853263,180,Urgent,2020-08-23,Abnormal,5,71,1,26,,,,DISCHARGED
+6,2021-03-22,39593.4357611308,161,Urgent,2021-04-15,Abnormal,6,188,2,14,,,,DISCHARGED
+7,2019-05-16,13546.817249364824,384,Elective,2019-06-02,Normal,7,20,1,19,Sudden loss of vision,"Conduct thorough eye examinations, identify the cause, prescribe appropriate treatments, and refer for specialized care.",H54.9 - Unspecified visual impairment,DISCHARGED
+8,2020-12-17,24903.03726973869,215,Elective,2020-12-22,Abnormal,8,102,1,29,"Patient describes a sudden, severe pain in the hip.",Assess for musculoskeletal issues or possible injury; prescribe pain relievers and recommend physical therapy.,"M19.9 - Osteoarthritis, unspecified",DISCHARGED
+9,2022-12-15,22788.23602637677,310,Urgent,2022-12-16,Normal,9,121,3,1,Burning sensation during urination,"Urinalysis, assessment for urinary tract infection, and prescription of antibiotics if confirmed.","N39.0 - Urinary tract infection, site not specified",DISCHARGED
+10,2021-04-13,40325.071393983046,306,Emergency,2021-05-11,Abnormal,10,466,1,25,,,,DISCHARGED
+11,2019-06-09,6185.903529552847,126,Emergency,2019-06-26,Inconclusive,11,214,2,24,,,,DISCHARGED
+12,2021-11-29,4835.945649525413,444,Elective,2021-12-14,Inconclusive,12,330,3,22,,,,DISCHARGED
+12,2022-07-07,2252.6827208169525,338,Elective,2022-08-02,Abnormal,7992,458,3,15,,,,DISCHARGED
+12,2021-11-28,27633.45013875761,212,Emergency,2021-12-23,Abnormal,8815,87,1,16,,,,DISCHARGED
+13,2021-07-29,13669.377744164887,492,Elective,2021-08-14,Normal,13,372,4,23,,,,DISCHARGED
+14,2021-06-05,10342.836123527371,120,Emergency,2021-06-25,Inconclusive,14,99,4,14,,,,DISCHARGED
+15,2021-08-07,27174.942906232496,492,Emergency,2021-08-14,Inconclusive,15,359,3,2,,,,DISCHARGED
+16,2019-11-15,17394.994264453202,315,Elective,2019-12-04,Inconclusive,16,151,1,3,Speech difficulties,"Speech therapy, medications, and addressing underlying causes such as stroke, neurological conditions, or vocal cord issues.","R47.9 - Speech disturbance, unspecified",DISCHARGED
+17,2022-03-08,45213.53762641964,475,Elective,2022-03-16,Inconclusive,17,130,4,11,Chief complaint is a constant feeling of heat and sweating.,Evaluate for possible hormonal issues or conditions such as hyperthyroidism; recommend further endocrine testing and appropriate interventions.,"M79.2 - Neuralgia and neuritis, unspecified",DISCHARGED
+18,2022-06-19,4262.91157816964,125,Elective,2022-06-29,Inconclusive,18,149,1,4,,,,DISCHARGED
+19,2019-07-10,16609.311817449878,366,Emergency,2019-08-07,Inconclusive,19,308,1,16,,,,DISCHARGED
+20,2023-02-25,32263.62215656245,238,Emergency,2023-03-27,Normal,20,257,3,5,Odd discoloration of the skin,"Dermatological evaluation, topical treatments, and addressing underlying causes such as vascular issues or skin conditions.","L29.9 - Pruritus, unspecified",DISCHARGED
+20,2019-06-21,39952.38485585516,145,Elective,2019-07-13,Inconclusive,1280,343,3,9,,,,DISCHARGED
+21,2022-12-12,42610.70456262938,364,Urgent,2022-12-26,Abnormal,21,491,0,21,,,,DISCHARGED
+22,2022-10-09,16701.34713196211,130,Emergency,2022-11-01,Abnormal,22,413,4,17,,,,DISCHARGED
+23,2019-01-10,22331.28015619921,120,Urgent,2019-01-31,Abnormal,23,293,4,26,,,,DISCHARGED
+23,2022-11-03,20142.76467342658,440,Elective,2022-12-02,Abnormal,5767,385,4,9,,,,DISCHARGED
+23,2019-02-28,38012.81444261646,315,Elective,2019-03-28,Abnormal,7305,191,2,5,,,,DISCHARGED
+24,2022-08-05,41319.500315655176,293,Urgent,2022-09-03,Normal,24,443,1,23,,,,DISCHARGED
+25,2021-05-27,37766.52123735682,292,Urgent,2021-06-23,Abnormal,25,276,3,5,,,,DISCHARGED
+26,2021-07-12,35834.356603177686,379,Elective,2021-07-29,Abnormal,26,160,4,19,,,,DISCHARGED
+27,2021-05-25,12680.730521058496,298,Emergency,2021-06-08,Abnormal,27,459,0,14,Persistent itching without rash,"Identification and treatment of underlying causes, antihistamines, and skin moisturizers.",L20 - Atopic dermatitis,DISCHARGED
+28,2019-05-14,12935.41324986354,392,Elective,2019-06-11,Abnormal,28,313,4,3,,,,DISCHARGED
+29,2022-12-02,18393.421751093483,162,Emergency,2022-12-18,Inconclusive,29,21,1,24,,,,DISCHARGED
+30,2021-11-09,22356.082268250702,456,Emergency,2021-11-28,Abnormal,30,252,1,15,,,,DISCHARGED
+31,2023-07-09,21001.27487283218,197,Emergency,,Normal,31,235,3,21,,,,OPEN
+32,2021-02-06,9007.96786622078,247,Urgent,2021-03-03,Abnormal,32,344,2,23,Unexplained bruising and bleeding,"Investigation for underlying hematologic conditions, medications, and potential interventions.","D63.9 - Anemia, unspecified",DISCHARGED
+32,2022-10-01,5706.438141736805,492,Emergency,2022-10-28,Abnormal,449,48,3,7,Recurrent sinus infections and facial pain,"Sinus imaging studies, assessment for allergies or structural issues, and prescription of antibiotics or other appropriate treatments.","J32.9 - Chronic sinusitis, unspecified",DISCHARGED
+33,2021-01-29,39031.362644016815,228,Elective,2021-02-23,Abnormal,33,474,4,6,,,,DISCHARGED
+34,2019-12-01,24609.37462680727,137,Emergency,2019-12-18,Abnormal,34,58,0,18,,,,DISCHARGED
+35,2019-11-12,5098.663127547211,192,Emergency,2019-11-24,Abnormal,35,169,3,25,Sudden onset of abdominal swelling,"Emergency medical attention, imaging studies, and possible surgical intervention","M54.9 - Dorsalgia, unspecified",DISCHARGED
+35,2021-07-08,31178.81992005491,143,Elective,2021-07-28,Normal,3727,475,2,16,,,,DISCHARGED
+36,2022-09-06,1000.1808370217516,258,Emergency,2022-09-18,Abnormal,36,187,3,20,"Sharp, shooting pain down the leg","Nerve conduction studies, assessment for nerve compression or disc issues, and physical therapy.","G58.9 - Mononeuropathy, unspecified",DISCHARGED
+37,2021-03-19,24913.55265165257,219,Elective,2021-03-20,Normal,37,463,1,12,Sudden onset of muscle weakness,"Neurological evaluation, imaging studies, and possible physical therapy","G47.9 - Sleep disorder, unspecified",DISCHARGED
+38,2021-02-24,24274.14160062449,364,Elective,2021-03-21,Normal,38,270,4,14,,,,DISCHARGED
+39,2021-06-30,16171.94855563634,414,Emergency,2021-07-14,Inconclusive,39,189,4,25,,,,DISCHARGED
+40,2019-03-25,39329.11430902151,110,Urgent,2019-04-08,Inconclusive,40,445,4,25,,,,DISCHARGED
+41,2021-08-15,22519.33617812455,465,Emergency,2021-09-06,Inconclusive,41,174,4,1,,,,DISCHARGED
+42,2023-03-03,1996.3107212810503,469,Urgent,2023-03-05,Inconclusive,42,445,4,27,,,,DISCHARGED
+43,2021-08-07,5470.20968689125,182,Emergency,2021-08-09,Inconclusive,43,50,4,9,,,,DISCHARGED
+44,2019-06-06,16036.109990023424,119,Emergency,2019-06-30,Normal,44,363,0,12,Frequent abdominal pain,"Evaluation by a physician, imaging studies, and possible dietary changes",R10.9 - Unspecified abdominal pain,DISCHARGED
+45,2019-10-13,10803.730343659594,388,Emergency,2019-10-29,Inconclusive,45,54,2,17,"Dry, hacking cough","Identify the cause, prescribe cough suppressants or expectorants, and recommend lifestyle changes for respiratory health.",R05 - Cough,DISCHARGED
+45,2021-10-05,9881.807963117068,433,Emergency,2021-10-30,Abnormal,6773,243,4,29,,,,DISCHARGED
+46,2022-10-20,38872.64522272379,412,Elective,2022-11-04,Abnormal,46,319,2,22,,,,DISCHARGED
+46,2023-03-30,7264.670968184325,212,Emergency,2023-04-22,Inconclusive,7173,130,4,10,,,,DISCHARGED
+47,2019-06-26,34132.623000118074,182,Emergency,2019-07-24,Normal,47,484,3,12,,,,DISCHARGED
+48,2020-04-03,25948.507189184053,359,Emergency,2020-04-06,Normal,48,306,4,18,Sudden onset of confusion,"Immediate medical attention, diagnostic tests to identify the cause of confusion, and treatment based on the diagnosis.","R41.82 - Altered mental status, unspecified",DISCHARGED
+49,2021-02-18,46461.82252356185,186,Urgent,2021-03-06,Abnormal,49,134,1,28,,,,DISCHARGED
+50,2019-06-14,10705.098399640798,437,Emergency,2019-07-13,Inconclusive,50,20,0,23,,,,DISCHARGED
+51,2022-11-26,49576.87403288612,132,Elective,2022-12-08,Abnormal,51,328,3,24,,,,DISCHARGED
+52,2023-08-25,8005.828337056341,271,Urgent,2023-09-12,Inconclusive,52,166,3,29,,,,DISCHARGED
+53,2022-03-29,41295.399748056494,361,Emergency,2022-04-02,Normal,53,273,1,28,"Patient describes a sudden, severe pain in the hip.",Assess for musculoskeletal issues or possible injury; prescribe pain relievers and recommend physical therapy.,"M19.9 - Osteoarthritis, unspecified",DISCHARGED
+54,2021-07-04,20080.29764490514,303,Emergency,2021-07-29,Normal,54,387,4,23,Persistent diarrhea with blood,"Identification and treatment of underlying gastrointestinal conditions, including medications, dietary changes, and rehydration.","K52.9 - Noninfective gastroenteritis and colitis, unspecified",DISCHARGED
+55,2019-11-04,1888.0021112903448,317,Emergency,2019-11-19,Inconclusive,55,88,0,21,Excessive gas and bloating,Gastrointestinal evaluation for potential digestive issues and initiation of appropriate treatment.,"J06.9 - Acute upper respiratory infection, unspecified",DISCHARGED
+56,2021-12-28,44935.26969698472,439,Emergency,2022-01-09,Abnormal,56,315,3,4,,,,DISCHARGED
+57,2022-10-27,10724.033246931533,153,Urgent,2022-11-18,Normal,57,13,0,2,,,,DISCHARGED
+58,2023-04-06,14691.25004225776,438,Elective,2023-04-22,Inconclusive,58,241,3,18,Persistent constipation,Consultation with a gastroenterologist for assessment and potential dietary and medical interventions.,K58.9 - Irritable bowel syndrome without diarrhea,DISCHARGED
+58,2022-04-26,4927.534646772167,421,Elective,2022-05-18,Abnormal,1239,264,4,22,,,,DISCHARGED
+58,2019-08-19,49228.707833991495,271,Emergency,2019-08-26,Inconclusive,1845,345,3,12,,,,DISCHARGED
+58,2019-09-03,39154.24733174383,271,Urgent,2019-09-23,Abnormal,4802,52,3,4,,,,DISCHARGED
+59,2020-01-19,47508.00017915965,120,Urgent,2020-01-24,Inconclusive,59,385,2,11,Sudden onset of severe abdominal pain and vomiting,"Assessment for gastrointestinal issues, imaging studies, and appropriate treatments.",K57.30 - Diverticulitis of large intestine without perforation or abscess without bleeding,DISCHARGED
+59,2020-09-29,15488.364529936747,195,Emergency,2020-10-02,Abnormal,9480,339,4,13,,,,DISCHARGED
+60,2020-02-29,2628.94781998456,380,Emergency,2020-03-12,Normal,60,91,1,5,,,,DISCHARGED
+61,2021-04-29,13794.720442081489,194,Urgent,2021-05-06,Inconclusive,61,366,1,29,Persistent cough with chest pain,"Investigation for underlying respiratory conditions, antibiotics if necessary, and symptomatic relief with cough suppressants. Evaluation for potential cardiac issues may also be considered.","J44.9 - Chronic obstructive pulmonary disease, unspecified",DISCHARGED
+61,2021-09-21,26987.12137071019,375,Elective,2021-09-26,Normal,3425,443,4,21,,,,DISCHARGED
+62,2021-02-07,9991.074445541251,199,Emergency,2021-03-06,Normal,62,454,1,8,Irregularity in menstrual cycles,"Hormone therapy, lifestyle changes, and addressing underlying gynecological issues. Investigate and treat hormonal imbalances.","N95.9 - Menopausal and perimenopausal disorder, unspecified",DISCHARGED
+63,2023-10-28,18904.738199568317,404,Urgent,,Inconclusive,63,427,4,16,,,,OPEN
+64,2020-08-08,44423.095535829976,301,Elective,2020-08-29,Normal,64,263,1,7,"Complains of persistent, severe joint pain.","Conduct a joint examination, order imaging if necessary, and prescribe pain relievers or anti-inflammatory medications.",M25.5 - Pain in joint,DISCHARGED
+64,2020-03-30,48195.51281350375,220,Elective,2020-04-08,Abnormal,3882,430,2,25,,,,DISCHARGED
+65,2023-07-09,22749.28413876537,223,Elective,2023-07-30,Inconclusive,65,34,1,12,,,,DISCHARGED
+66,2021-06-13,21965.07965627856,410,Emergency,2021-06-23,Abnormal,66,205,3,28,Blurred vision and eye pain,"Ophthalmic examination, corrective lenses, and medications for eye conditions. Monitor for any signs of worsening vision or complications.",H52.9 - Unspecified visual loss,DISCHARGED
+67,2022-11-23,8311.397389222286,205,Urgent,2022-11-29,Abnormal,67,80,4,4,,,,DISCHARGED
+68,2020-12-31,43547.77222226695,134,Urgent,2021-01-06,Abnormal,68,419,0,28,,,,DISCHARGED
+69,2020-02-20,24509.041814010277,407,Urgent,2020-02-27,Inconclusive,69,49,0,21,Recurrent headaches and light sensitivity,"Pain relievers, lifestyle modifications, and investigation for potential migraine triggers. Monitor for headache frequency and adjust treatment.","G43.9 - Migraine, unspecified",DISCHARGED
+69,2019-06-14,36026.53829069928,148,Emergency,2019-06-18,Inconclusive,5545,359,4,21,,,,DISCHARGED
+70,2020-12-30,1997.332761270466,188,Urgent,2021-01-18,Normal,70,387,2,16,,,,DISCHARGED
+71,2020-03-28,6575.139467900149,213,Emergency,2020-04-03,Abnormal,71,1,1,2,,,,DISCHARGED
+72,2020-05-07,37421.29665993603,405,Emergency,2020-06-04,Abnormal,72,389,2,27,,,,DISCHARGED
+73,2022-04-24,4679.119038677208,358,Elective,2022-05-22,Normal,73,53,0,5,,,,DISCHARGED
+74,2021-07-30,22787.2792441943,147,Urgent,2021-08-27,Abnormal,74,105,4,13,,,,DISCHARGED
+75,2023-08-12,33925.02014329144,115,Elective,2023-08-29,Normal,75,259,4,14,,,,DISCHARGED
+76,2021-07-07,42685.19000354352,436,Emergency,2021-07-16,Abnormal,76,309,2,13,,,,DISCHARGED
+77,2020-08-24,9029.126290619311,263,Emergency,2020-09-05,Normal,77,476,2,10,,,,DISCHARGED
+78,2019-07-27,6777.229313799993,493,Emergency,2019-08-08,Inconclusive,78,190,1,10,Excessive gas and bloating,Gastrointestinal evaluation for potential digestive issues and initiation of appropriate treatment.,"J06.9 - Acute upper respiratory infection, unspecified",DISCHARGED
+78,2021-10-05,18232.7682106744,422,Urgent,2021-10-20,Abnormal,2603,401,3,8,,,,DISCHARGED
+79,2023-08-19,28792.631974631822,460,Emergency,2023-09-07,Inconclusive,79,217,3,5,,,,DISCHARGED
+80,2021-01-15,22081.278260597264,356,Emergency,2021-01-26,Abnormal,80,43,1,14,,,,DISCHARGED
+81,2023-08-16,26440.396725683902,142,Elective,2023-09-15,Abnormal,81,161,3,11,,,,DISCHARGED
+82,2019-10-22,46144.93971840711,392,Emergency,2019-11-10,Normal,82,201,0,28,,,,DISCHARGED
+83,2018-12-28,5319.542762776323,139,Elective,2019-01-27,Abnormal,83,445,3,5,Memory decline and perplexity,"Cognitive assessments, medication management, and lifestyle changes. Identify and address the underlying cause of cognitive decline.","F01.9 - Vascular dementia, unspecified",DISCHARGED
+84,2019-01-12,44047.14424188422,482,Elective,2019-02-11,Normal,84,483,1,0,,,,DISCHARGED
+84,2022-06-04,17592.873248294633,330,Elective,2022-07-02,Normal,7745,269,3,24,,,,DISCHARGED
+85,2019-06-30,47452.441876165394,141,Urgent,2019-07-20,Abnormal,85,350,4,15,Persistent diarrhea with blood,"Identification and treatment of underlying gastrointestinal conditions, including medications, dietary changes, and rehydration.","K52.9 - Noninfective gastroenteritis and colitis, unspecified",DISCHARGED
+86,2020-12-12,34056.929869869935,397,Emergency,2020-12-29,Normal,86,303,2,19,,,,DISCHARGED
+87,2019-10-21,17241.1163626356,347,Urgent,2019-10-22,Abnormal,87,270,0,14,,,,DISCHARGED
+88,2021-02-10,18898.603555373968,245,Elective,2021-02-21,Inconclusive,88,455,4,1,,,,DISCHARGED
+89,2020-08-15,35869.40641203239,143,Elective,2020-08-29,Normal,89,461,4,16,,,,DISCHARGED
+90,2022-03-17,23559.596143840925,405,Emergency,2022-04-09,Inconclusive,90,214,1,2,,,,DISCHARGED
+91,2021-10-23,23777.795524651938,142,Elective,2021-11-21,Abnormal,91,251,2,2,,,,DISCHARGED
+92,2021-09-22,16931.636008434823,108,Emergency,2021-10-22,Normal,92,189,2,4,Tightness in the chest and whistling sound while breathing,"Bronchodilators, corticosteroids, and lifestyle changes. Manage inflammation and improve respiratory function.","M62.9 - Disorder of muscle, unspecified",DISCHARGED
+93,2021-03-28,13073.28802256408,268,Emergency,2021-04-06,Normal,93,295,0,16,,,,DISCHARGED
+94,2018-11-18,5092.74967506549,182,Urgent,2018-12-08,Inconclusive,94,212,1,22,,,,DISCHARGED
+95,2020-02-26,22577.60260775006,119,Elective,2020-03-18,Abnormal,95,207,0,28,,,,DISCHARGED
+96,2020-12-10,11057.975641406209,176,Emergency,2021-01-09,Abnormal,96,236,3,16,,,,DISCHARGED
+97,2022-10-15,1923.9067941825535,462,Elective,2022-10-19,Abnormal,97,337,4,19,,,,DISCHARGED
+98,2023-07-03,33776.79958830402,484,Urgent,2023-07-19,Inconclusive,98,366,0,5,,,,DISCHARGED
+99,2023-04-23,38450.62746287311,329,Urgent,2023-05-01,Normal,99,52,4,0,,,,DISCHARGED
+100,2020-10-05,48379.06255904229,335,Urgent,2020-11-03,Inconclusive,100,279,1,6,,,,DISCHARGED
+101,2021-09-12,40340.5304226113,201,Emergency,2021-09-27,Inconclusive,101,409,3,25,,,,DISCHARGED
+102,2022-10-31,18161.75197765212,309,Emergency,2022-11-29,Inconclusive,102,216,1,14,,,,DISCHARGED
+103,2020-12-28,23517.461851862125,389,Urgent,2021-01-14,Normal,103,251,3,6,Pain in the buttocks and thighs,"Identification and treatment of underlying causes, pain management medications, and physical therapy.",M54.2 - Cervicalgia,DISCHARGED
+104,2019-08-25,24116.59972560668,217,Urgent,2019-09-23,Inconclusive,104,187,3,18,,,,DISCHARGED
+105,2020-02-16,8895.137287821723,137,Elective,2020-02-27,Abnormal,105,379,4,19,Severe headache and nausea,Prescribed analgesics for headache relief and antiemetics for nausea control. Ordered imaging tests (CT scan or MRI) to rule out serious causes like intracranial hemorrhage or mass.,R51 - Headache,DISCHARGED
+106,2022-06-14,48995.04883877174,299,Emergency,2022-07-13,Inconclusive,106,492,1,21,,,,DISCHARGED
+107,2021-08-16,17835.950541843562,275,Urgent,2021-09-01,Normal,107,40,1,29,,,,DISCHARGED
+108,2023-03-02,36379.94714743435,181,Emergency,2023-03-27,Abnormal,108,156,0,10,Abnormal discharge from the nipple,"Investigation for underlying breast conditions, medications, and potential surgical interventions.",N63 - Unspecified lump in breast,DISCHARGED
+109,2021-01-22,23684.915547098724,401,Emergency,2021-02-19,Abnormal,109,14,1,22,,,,DISCHARGED
+110,2023-05-25,20312.769821444414,263,Elective,2023-06-15,Inconclusive,110,300,0,13,Chest tightness and palpitations,"Immediate medical attention, evaluation for cardiac issues, medications, and lifestyle modifications.","I21.9 - Acute myocardial infarction, unspecified",DISCHARGED
+111,2020-11-11,47999.806126673175,214,Elective,2020-11-14,Normal,111,64,2,12,,,,DISCHARGED
+112,2019-12-05,41814.42446823161,267,Emergency,2019-12-13,Inconclusive,112,344,2,19,,,,DISCHARGED
+113,2021-05-31,25436.99471967156,211,Urgent,2021-06-01,Inconclusive,113,326,2,25,,,,DISCHARGED
+113,2023-05-19,40484.25712271965,462,Elective,2023-05-20,Normal,4400,8,1,26,,,,DISCHARGED
+114,2020-03-08,22139.971997018227,247,Elective,2020-04-06,Normal,114,343,1,24,,,,DISCHARGED
+115,2019-06-21,39666.240550571936,482,Elective,2019-07-20,Inconclusive,115,128,0,8,Difficulty in swallowing liquids,"Evaluation by a speech therapist or gastroenterologist, possible swallowing exercises",R47.01 - Aphasia,DISCHARGED
+116,2022-03-27,26051.414457974857,184,Emergency,2022-04-07,Inconclusive,116,491,3,8,,,,DISCHARGED
+117,2019-09-13,19279.260214819587,140,Emergency,2019-09-16,Abnormal,117,135,0,15,,,,DISCHARGED
+118,2022-03-23,32007.35285877332,416,Elective,2022-04-04,Inconclusive,118,471,2,11,,,,DISCHARGED
+119,2020-06-19,36823.92825999236,179,Elective,2020-07-04,Normal,119,62,0,9,,,,DISCHARGED
+120,2021-07-09,36946.000267329895,115,Urgent,2021-07-10,Normal,120,138,3,5,,,,DISCHARGED
+121,2020-01-14,3345.703488808345,292,Elective,2020-02-05,Inconclusive,121,498,1,17,Fatigue and unexplained weight loss,"Conducted a thorough physical examination and ordered blood tests to assess for underlying medical conditions such as anemia, thyroid dysfunction, or infections. Referred the patient for imaging studies (CT scan or X-rays) to investigate potential malignancies. Developed a treatment plan based on the identified cause, which may include medications, surgery, or lifestyle modifications.",R10.9 - Unspecified abdominal pain,DISCHARGED
+122,2022-11-01,21591.836167692487,289,Elective,2022-11-24,Abnormal,122,80,0,1,,,,DISCHARGED
+123,2021-08-24,13080.66532485659,293,Elective,2021-09-06,Abnormal,123,391,2,26,,,,DISCHARGED
+124,2023-04-28,31008.47930812416,350,Urgent,2023-05-04,Abnormal,124,162,2,19,,,,DISCHARGED
+125,2021-11-14,31546.52020237202,104,Urgent,2021-11-26,Abnormal,125,418,1,8,,,,DISCHARGED
+126,2020-07-16,9824.265046284614,238,Emergency,2020-08-05,Abnormal,126,288,0,18,Chronic back pain,"Physical therapy, pain medications, and lifestyle modifications. Imaging studies (MRI, X-rays) to identify structural issues. Consideration of surgical options if conservative measures are ineffective. Regular follow-up to manage pain and monitor progress.",M54.5 - Low back pain,DISCHARGED
+127,2022-04-28,44419.985424088765,220,Elective,2022-05-20,Normal,127,378,3,5,,,,DISCHARGED
+128,2023-08-03,13759.843812407513,464,Urgent,,Inconclusive,128,260,1,1,,,,OPEN
+129,2022-04-30,22862.208504756825,215,Urgent,2022-05-11,Normal,129,489,0,14,,,,DISCHARGED
+130,2020-10-20,40372.11674045899,419,Urgent,2020-10-23,Normal,130,230,4,16,,,,DISCHARGED
+131,2020-08-07,37867.019332053904,445,Emergency,2020-08-28,Normal,131,40,2,15,,,,DISCHARGED
+132,2022-12-01,42968.27269849119,401,Emergency,2022-12-04,Normal,132,27,3,27,Frequent nosebleeds with no apparent cause,"Identification and treatment of underlying causes, including nasal moisture, cauterization, or potential referral to an ear, nose, and throat specialist.","J30.9 - Allergic rhinitis, unspecified",DISCHARGED
+133,2019-03-04,23907.335315170323,247,Elective,2019-03-24,Inconclusive,133,134,3,20,Numbness and tingling in the fingers and toes,"Nerve conduction studies, assessment for neurological issues, and physical therapy.","G47.9 - Sleep disorder, unspecified",DISCHARGED
+133,2019-11-27,15299.234835051224,481,Emergency,2019-12-08,Abnormal,5468,200,3,7,,,,DISCHARGED
+134,2020-05-31,17415.97576710672,398,Emergency,2020-06-18,Normal,134,327,2,9,,,,DISCHARGED
+134,2023-02-04,10042.06121892342,198,Emergency,,Normal,8968,267,0,9,,,,OPEN
+135,2020-07-29,49219.20954307443,146,Elective,2020-08-20,Inconclusive,135,417,1,17,,,,DISCHARGED
+136,2023-04-18,6171.457067712023,153,Emergency,,Abnormal,136,32,0,9,,,,OPEN
+137,2020-08-20,31644.800997890783,336,Emergency,2020-08-22,Normal,137,47,1,8,,,,DISCHARGED
+138,2023-07-09,44535.25303619564,413,Emergency,2023-07-17,Normal,138,406,3,27,Chest heaviness and indigestion,"Evaluate for cardiovascular issues and gastrointestinal disorders, prescribe medications as needed, and recommend dietary changes.","I45.9 - Conduction disorder, unspecified",DISCHARGED
+139,2023-08-19,10591.269644030772,115,Emergency,2023-08-27,Inconclusive,139,61,0,23,Abnormal eye discharge,"Antibiotics for infections, antivirals for viral infections, or other targeted treatments depending on the cause","J01.9 - Acute sinusitis, unspecified",DISCHARGED
+140,2021-05-09,43535.60904445826,145,Emergency,2021-05-24,Normal,140,215,3,18,,,,DISCHARGED
+141,2019-04-21,41058.23387378459,148,Urgent,2019-05-09,Abnormal,141,292,4,0,,,,DISCHARGED
+142,2021-06-23,7154.956699857513,432,Emergency,2021-07-03,Inconclusive,142,98,3,3,Difficulty in opening the mouth wide,"Physical therapy, medications for underlying causes, and lifestyle modifications. Referral to specialists, such as a dentist or oral surgeon, may be necessary.","K08.9 - Disorder of teeth and supporting structures, unspecified",DISCHARGED
+143,2022-04-30,46131.07031578395,430,Emergency,2022-05-18,Normal,143,171,3,23,Pain behind the eyes,"Conduct eye examinations, prescribe pain relievers, and recommend lifestyle changes for eye health.",H57.9 - Unspecified disorder of eye and adnexa,DISCHARGED
+144,2021-04-01,16487.676785652297,406,Elective,2021-05-01,Abnormal,144,359,1,2,Persistent itching in the genital area,Consultation with a dermatologist or gynecologist for assessment and treatment of the underlying cause.,"L65.9 - Nonscarring hair loss, unspecified",DISCHARGED
+145,2023-04-27,31583.5527912602,214,Emergency,,Abnormal,145,213,4,9,,,,OPEN
+146,2021-08-20,29289.6526009692,295,Elective,2021-08-28,Abnormal,146,474,3,11,,,,DISCHARGED
+147,2019-12-04,27022.82692689431,175,Urgent,2019-12-19,Normal,147,34,3,17,,,,DISCHARGED
+148,2020-08-20,13962.427775097512,409,Urgent,2020-09-14,Inconclusive,148,448,4,22,Persistent dry cough,"Cough suppressants, hydration, and investigation for potential respiratory conditions. Monitor for improvement and address any underlying issues.",R05 - Cough,DISCHARGED
+149,2021-12-16,18991.073222521736,424,Emergency,2021-12-26,Normal,149,226,4,19,,,,DISCHARGED
+150,2019-06-25,8851.608731170869,168,Elective,2019-06-29,Inconclusive,150,100,0,5,Difficulty in swallowing,"Diagnostic tests to identify the cause. Treat with medications, therapy, or surgery depending on the underlying issue.",R53.81 - Other malaise,DISCHARGED
+151,2020-04-02,31670.263275760328,136,Emergency,2020-04-22,Inconclusive,151,430,1,20,,,,DISCHARGED
+152,2020-03-17,25129.17595189029,459,Emergency,2020-04-06,Inconclusive,152,461,4,1,,,,DISCHARGED
+153,2022-07-31,6787.533990371548,110,Urgent,2022-08-20,Inconclusive,153,130,4,9,,,,DISCHARGED
+154,2022-04-09,5974.970205241097,238,Emergency,2022-04-13,Inconclusive,154,256,2,1,,,,DISCHARGED
+155,2022-03-31,18200.75799706072,261,Elective,2022-04-06,Abnormal,155,4,4,29,,,,DISCHARGED
+156,2019-11-27,10753.757615365406,145,Urgent,2019-12-14,Normal,156,217,1,8,,,,DISCHARGED
+157,2022-03-02,28004.34153668766,261,Elective,2022-03-25,Abnormal,157,254,3,26,Impaired coordination and tremors,"Perform neurological assessments, prescribe medications for tremor control, and recommend physical therapy.",G25.0 - Essential tremor,DISCHARGED
+158,2022-07-13,41890.24643937346,257,Emergency,2022-07-26,Inconclusive,158,397,3,9,,,,DISCHARGED
+159,2020-04-28,23961.069814057933,170,Elective,2020-05-24,Inconclusive,159,358,3,1,Severe leg pain with walking,"Identification and treatment of underlying vascular or musculoskeletal conditions, lifestyle modifications, and physical therapy.","I73.9 - Peripheral vascular disease, unspecified",DISCHARGED
+160,2021-10-21,42051.09409357057,219,Emergency,2021-11-09,Abnormal,160,282,3,7,,,,DISCHARGED
+161,2023-04-02,32613.241610463538,186,Elective,2023-04-25,Abnormal,161,392,2,23,,,,DISCHARGED
+162,2023-05-19,36745.210455298446,451,Elective,,Abnormal,162,206,4,16,,,,OPEN
+163,2020-02-02,21341.238842723888,372,Emergency,2020-02-18,Normal,163,14,3,16,,,,DISCHARGED
+164,2022-02-18,26060.673368682383,202,Emergency,2022-02-23,Abnormal,164,345,0,28,,,,DISCHARGED
+164,2023-03-13,37318.52253084823,372,Urgent,,Normal,186,41,3,3,,,,OPEN
+164,2020-02-02,38972.20553391844,312,Emergency,2020-02-11,Normal,6871,379,4,17,,,,DISCHARGED
+165,2020-04-29,23968.31691825013,245,Elective,2020-05-18,Normal,165,460,3,11,,,,DISCHARGED
+166,2022-02-01,25926.948542070604,394,Elective,2022-02-15,Normal,166,178,2,16,Difficulty walking and balance problems,"Neurological assessment, physical therapy, and assistive devices. Monitor for changes in mobility and adjust treatment as needed.","G81.90 - Hemiplegia, unspecified",DISCHARGED
+167,2023-10-08,13981.11261300321,372,Elective,2023-10-27,Abnormal,167,62,1,8,,,,DISCHARGED
+168,2023-05-24,21470.41773819721,264,Elective,2023-05-27,Inconclusive,168,351,1,28,,,,DISCHARGED
+169,2018-12-23,45391.284642001214,398,Urgent,2019-01-13,Normal,169,230,4,18,Sudden onset of leg swelling,"Emergency medical attention, vascular evaluation, and possible imaging studies",T78.40 - Unspecified adverse effect of drug or medicament,DISCHARGED
+170,2020-03-04,20926.29797947113,279,Emergency,2020-04-01,Abnormal,170,240,1,13,,,,DISCHARGED
+171,2019-08-24,14029.206950528902,260,Emergency,2019-09-05,Abnormal,171,51,1,13,,,,DISCHARGED
+172,2020-12-04,47034.49402476752,499,Emergency,2020-12-12,Normal,172,95,0,29,,,,DISCHARGED
+173,2019-05-18,48782.85631566246,452,Emergency,2019-05-31,Normal,173,387,4,16,"Chief complaint is a persistent, pulsating headache.",Assess for migraines or tension headaches; prescribe pain relievers and consider preventive medications.,"G44.209 - Tension-type headache, unspecified, not intractable",DISCHARGED
+174,2022-09-23,40262.31151423387,365,Urgent,2022-10-19,Inconclusive,174,221,4,1,Constipation,"Dietary changes (increased fiber intake, hydration), laxatives, and addressing underlying causes such as irritable bowel syndrome or medications. Regular follow-up to assess bowel function and adjust treatment.",K58 - Irritable bowel syndrome,DISCHARGED
+174,2019-09-27,12540.246991303611,386,Emergency,2019-10-14,Inconclusive,1365,484,1,7,,,,DISCHARGED
+174,2021-01-28,10914.944587775164,260,Urgent,2021-02-13,Inconclusive,6775,406,1,4,,,,DISCHARGED
+175,2022-12-18,17902.64639380951,267,Urgent,2023-01-05,Inconclusive,175,230,1,26,,,,DISCHARGED
+176,2020-05-13,15773.901182914306,340,Emergency,2020-06-03,Inconclusive,176,236,2,6,Unexplained bruising,Hematological evaluation to assess blood clotting and potential underlying issues.,"D68.9 - Hemorrhagic disorder, unspecified",DISCHARGED
+177,2020-11-03,31155.40427129732,360,Emergency,2020-11-07,Inconclusive,177,142,3,21,,,,DISCHARGED
+178,2020-03-25,7140.773832777042,290,Urgent,2020-04-10,Normal,178,170,2,28,,,,DISCHARGED
+179,2023-05-02,21901.826644158733,103,Urgent,2023-05-27,Inconclusive,179,28,4,15,,,,DISCHARGED
+180,2022-12-07,36744.03787993472,187,Urgent,2022-12-22,Abnormal,180,35,0,15,,,,DISCHARGED
+180,2019-07-14,8754.548885920169,452,Urgent,2019-08-11,Inconclusive,5771,12,3,16,,,,DISCHARGED
+181,2020-05-26,37006.72482949869,378,Elective,2020-06-05,Inconclusive,181,159,0,21,,,,DISCHARGED
+182,2022-06-27,42431.39127028394,334,Elective,2022-07-02,Normal,182,326,4,26,Persistent constipation,Consultation with a gastroenterologist for assessment and potential dietary and medical interventions.,K58.9 - Irritable bowel syndrome without diarrhea,DISCHARGED
+182,2019-11-12,4825.244065937908,340,Elective,2019-11-29,Normal,7627,186,4,6,,,,DISCHARGED
+183,2020-07-10,14578.913011822762,470,Urgent,2020-08-04,Normal,183,242,0,19,,,,DISCHARGED
+183,2019-08-30,14027.139384365915,486,Urgent,2019-09-15,Abnormal,8295,85,0,7,,,,DISCHARGED
+184,2021-12-12,30845.782022184423,252,Elective,2021-12-18,Inconclusive,184,283,0,7,,,,DISCHARGED
+185,2023-06-01,14876.215477845824,162,Emergency,,Abnormal,185,65,4,22,Persistent feelings of sadness and hopelessness,"Counseling, psychotherapy, and, if necessary, medications such as antidepressants. Evaluation for underlying mental health conditions is essential.","F90.9 - Attention-deficit hyperactivity disorder, unspecified type",OPEN
+187,2019-07-15,5727.338103033213,450,Elective,2019-07-31,Abnormal,187,169,1,10,,,,DISCHARGED
+188,2022-11-17,38068.85215268489,106,Emergency,2022-11-26,Abnormal,188,44,0,14,,,,DISCHARGED
+189,2019-01-23,21198.65472662128,259,Urgent,2019-02-02,Abnormal,189,61,3,17,Chief complaint is a constant feeling of heat and sweating.,Evaluate for possible hormonal issues or conditions such as hyperthyroidism; recommend further endocrine testing and appropriate interventions.,"M79.2 - Neuralgia and neuritis, unspecified",DISCHARGED
+190,2022-03-25,35415.68222692115,344,Urgent,2022-04-04,Normal,190,440,4,5,,,,DISCHARGED
+191,2022-10-25,3673.0429478707465,489,Urgent,2022-10-28,Normal,191,133,2,21,,,,DISCHARGED
+192,2018-11-21,1608.691792689302,153,Urgent,2018-11-29,Abnormal,192,283,2,11,"Chief complaint is a persistent, pulsating headache.",Assess for migraines or tension headaches; prescribe pain relievers and consider preventive medications.,"G44.209 - Tension-type headache, unspecified, not intractable",DISCHARGED
+193,2022-09-30,24357.6078664628,276,Urgent,2022-10-05,Abnormal,193,27,3,14,,,,DISCHARGED
+194,2022-02-24,28710.513951078006,134,Elective,2022-02-26,Abnormal,194,107,1,27,,,,DISCHARGED
+195,2019-12-30,7942.853285893594,155,Emergency,2020-01-26,Abnormal,195,43,0,22,,,,DISCHARGED
+196,2018-11-09,3623.40823141465,361,Urgent,2018-11-19,Abnormal,196,339,4,5,,,,DISCHARGED
+197,2021-06-02,5516.704185371408,155,Urgent,2021-06-14,Abnormal,197,285,0,17,Frequent abdominal pain,"Evaluation by a physician, imaging studies, and possible dietary changes",R10.9 - Unspecified abdominal pain,DISCHARGED
+198,2021-11-12,1452.0538192226131,120,Emergency,2021-11-28,Abnormal,198,445,4,23,,,,DISCHARGED
+199,2019-10-30,19630.673492911475,455,Urgent,2019-11-13,Inconclusive,199,330,2,19,,,,DISCHARGED
+200,2023-09-18,7061.842439551254,425,Urgent,,Abnormal,200,127,0,8,,,,OPEN
+201,2019-07-21,48659.59883179092,108,Urgent,2019-08-10,Normal,201,347,3,7,,,,DISCHARGED
+202,2021-02-13,4357.928046957646,361,Emergency,2021-03-02,Abnormal,202,472,1,13,,,,DISCHARGED
+203,2020-02-12,17166.802113751983,181,Elective,2020-03-06,Abnormal,203,230,3,18,,,,DISCHARGED
+203,2020-11-16,48634.28489530816,352,Elective,2020-12-06,Normal,2326,189,1,18,,,,DISCHARGED
+203,2021-03-06,31829.563417226123,192,Emergency,2021-03-25,Normal,3189,224,0,7,,,,DISCHARGED
+203,2019-06-14,41920.04967706079,152,Elective,2019-07-08,Normal,6757,384,0,1,,,,DISCHARGED
+204,2023-07-11,34595.32839489074,205,Elective,,Abnormal,204,376,1,24,,,,OPEN
+205,2023-01-17,4871.013184133684,400,Elective,,Abnormal,205,282,2,3,,,,OPEN
+206,2022-08-12,24714.11476217247,127,Emergency,2022-08-28,Inconclusive,206,445,4,5,,,,DISCHARGED
+207,2021-03-28,25146.966653393283,148,Emergency,2021-04-04,Normal,207,120,3,2,Sudden onset of chest pain,"Immediate evaluation by a cardiologist, possible ECG and cardiac enzymes test","I20.9 - Angina pectoris, unspecified",DISCHARGED
+208,2019-05-14,1523.106019881822,333,Elective,2019-05-15,Normal,208,115,3,2,,,,DISCHARGED
+209,2021-03-29,42208.79874931622,162,Elective,2021-04-25,Inconclusive,209,460,3,18,,,,DISCHARGED
+210,2019-05-12,17656.0383962488,119,Urgent,2019-05-25,Normal,210,232,0,10,,,,DISCHARGED
+211,2021-05-24,19286.481815291507,456,Elective,2021-06-21,Normal,211,258,3,28,,,,DISCHARGED
+212,2022-08-28,12580.88842813392,443,Elective,2022-09-20,Normal,212,358,4,9,,,,DISCHARGED
+213,2022-07-26,24153.70930246234,129,Urgent,2022-08-21,Normal,213,197,4,11,Loss of taste and smell,"Identify underlying causes such as infections or neurological issues, prescribe medications if applicable, and monitor for improvement.",R29.9 - Unspecified symptoms and signs involving the nervous and musculoskeletal systems,DISCHARGED
+214,2020-06-28,33771.61714774528,292,Elective,2020-07-23,Normal,214,455,1,13,,,,DISCHARGED
+215,2021-05-06,35774.256988922985,164,Emergency,2021-05-30,Inconclusive,215,410,0,29,Abnormal bleeding,Diagnostic tests to identify the cause. Treat underlying gynecological or gastrointestinal issues.,N94.6 - Dyspareunia,DISCHARGED
+216,2018-11-10,26660.61244403476,486,Elective,2018-11-14,Abnormal,216,136,4,29,,,,DISCHARGED
+217,2021-10-29,12586.402694767605,440,Elective,2021-11-12,Inconclusive,217,317,2,27,,,,DISCHARGED
+218,2021-02-23,36936.78774160133,275,Elective,2021-03-06,Abnormal,218,164,0,17,,,,DISCHARGED
+219,2020-01-06,3973.849432100773,265,Urgent,2020-01-10,Abnormal,219,224,0,23,,,,DISCHARGED
+220,2022-08-11,7377.715552608968,459,Elective,2022-08-23,Normal,220,306,4,8,,,,DISCHARGED
+221,2019-11-15,41708.40918418684,193,Urgent,2019-12-12,Normal,221,233,2,14,Unexplained fear or anxiety,"Psychological evaluation, counseling, and addressing underlying mental health issues","F32.9 - Major depressive disorder, single episode, unspecified",DISCHARGED
+222,2021-11-27,39323.85130398303,309,Emergency,2021-12-11,Inconclusive,222,171,1,23,Unexplained lumps or bumps on the body,"Investigation for underlying causes, such as cysts, tumors, or infections. Treatment may involve observation, removal, or other medical interventions.","N40.9 - Hyperplasia of prostate, unspecified",DISCHARGED
+223,2019-03-19,45969.61025007398,222,Emergency,2019-04-18,Normal,223,151,4,25,,,,DISCHARGED
+224,2020-10-17,37374.02613608901,488,Emergency,2020-11-14,Abnormal,224,462,2,2,,,,DISCHARGED
+225,2023-05-17,39086.98787283012,472,Emergency,,Normal,225,314,0,22,Abnormal hair loss,"Identification and treatment of the underlying cause, which may involve medications, lifestyle changes, or topical treatments.",N94.9 - Unspecified conditions associated with female genital organs and menstrual cycle,OPEN
+226,2020-10-05,40530.70254051108,391,Urgent,2020-10-16,Normal,226,373,2,10,Osteoporosis,"Calcium and vitamin D supplementation, medications to strengthen bones, and weight-bearing exercise. Regular monitoring of bone density and adjustments to treatment as needed.",M81.0 - Postmenopausal osteoporosis with pathological fracture,DISCHARGED
+227,2021-11-07,11571.570777611638,295,Elective,2021-11-22,Inconclusive,227,159,0,9,,,,DISCHARGED
+228,2018-11-05,44256.64930794812,186,Urgent,2018-11-18,Normal,228,95,4,17,Back pain and muscle spasms,"Physical therapy, pain relievers, and muscle relaxants. Identify and address the underlying cause of the back pain.",M54.5 - Low back pain,DISCHARGED
+229,2019-12-06,11113.373663116638,162,Urgent,2019-12-17,Abnormal,229,471,4,3,,,,DISCHARGED
+230,2021-03-20,19660.006933679557,179,Elective,2021-04-03,Inconclusive,230,232,3,27,Sudden and severe pain,Immediate evaluation to identify the cause. Treat with pain relievers and interventions based on the specific diagnosis.,G44.82 - Headache associated with sexual activity,DISCHARGED
+231,2020-01-03,45434.40973278368,230,Urgent,2020-01-30,Abnormal,231,179,3,12,,,,DISCHARGED
+232,2019-02-28,49035.20692704052,460,Urgent,2019-03-26,Inconclusive,232,112,3,29,,,,DISCHARGED
+233,2023-06-25,43321.06324132443,322,Elective,2023-06-28,Normal,233,317,4,28,Excessive hair loss,Dermatological evaluation for assessment of hair loss causes and initiation of appropriate treatment.,"L65.9 - Nonscarring hair loss, unspecified",DISCHARGED
+234,2022-01-03,44033.88631580622,272,Emergency,2022-01-12,Abnormal,234,496,1,5,,,,DISCHARGED
+235,2021-08-20,36912.186705469736,452,Emergency,2021-09-01,Normal,235,441,4,26,,,,DISCHARGED
+236,2021-02-03,23391.79405275708,301,Urgent,2021-03-05,Inconclusive,236,51,2,20,,,,DISCHARGED
+237,2022-04-09,12547.100881090744,154,Elective,2022-05-05,Normal,237,267,4,12,,,,DISCHARGED
+238,2020-02-02,28792.05062080646,416,Emergency,2020-02-15,Abnormal,238,294,4,24,Recurrent urinary tract infections,"Antibiotics, urological evaluation, and lifestyle modifications. Monitor for recurrence and address any underlying urinary issues.","N39.0 - Urinary tract infection, site not specified",DISCHARGED
+239,2022-07-30,48047.65258952828,414,Urgent,2022-08-13,Inconclusive,239,385,0,25,,,,DISCHARGED
+240,2021-04-11,18782.95572717789,236,Elective,2021-04-21,Abnormal,240,386,0,19,,,,DISCHARGED
+241,2023-07-06,3866.337052231231,375,Emergency,,Abnormal,241,112,0,4,,,,OPEN
+242,2021-05-08,23016.760104322355,141,Urgent,2021-05-26,Normal,242,100,4,19,,,,DISCHARGED
+243,2022-06-17,10159.670834409591,221,Urgent,2022-07-04,Inconclusive,243,112,1,13,,,,DISCHARGED
+244,2021-12-29,2212.477918683048,244,Emergency,2022-01-18,Normal,244,439,2,12,,,,DISCHARGED
+245,2020-08-14,34789.57595578117,201,Emergency,2020-08-30,Inconclusive,245,80,2,13,,,,DISCHARGED
+246,2022-07-20,49488.20077925565,287,Urgent,2022-07-27,Normal,246,186,1,7,Abdominal bloating and discomfort after eating,"Assessment for gastrointestinal issues, dietary changes, and anti-gas medications.",R12 - Heartburn,DISCHARGED
+247,2021-01-11,30304.65384984076,129,Urgent,2021-01-29,Inconclusive,247,112,1,15,,,,DISCHARGED
+248,2023-10-28,24559.75928726179,179,Emergency,2023-11-02,Abnormal,248,1,2,12,,,,DISCHARGED
+249,2020-12-04,13318.195486021532,181,Elective,2020-12-30,Abnormal,249,129,3,23,,,,DISCHARGED
+250,2023-03-16,30570.902071926805,243,Elective,2023-04-14,Normal,250,219,0,14,,,,DISCHARGED
+251,2020-03-24,12831.046557387592,370,Elective,2020-03-28,Inconclusive,251,53,0,18,,,,DISCHARGED
+252,2021-10-22,2684.4017211574974,147,Elective,2021-11-04,Inconclusive,252,342,2,0,,,,DISCHARGED
+253,2021-04-17,43535.02257204043,237,Elective,2021-05-16,Inconclusive,253,484,1,21,,,,DISCHARGED
+254,2020-07-20,41414.986529871,292,Urgent,2020-08-09,Abnormal,254,223,3,1,,,,DISCHARGED
+254,2020-10-01,27011.078263229403,357,Urgent,2020-10-17,Inconclusive,1492,224,2,17,Excessive drooling,"Evaluation by a neurologist or dentist, possible treatment for underlying causes","G50.9 - Bells palsy, unspecified",DISCHARGED
+255,2022-04-28,16085.737509110111,465,Elective,2022-05-25,Normal,255,384,0,18,"Dry, hacking cough","Identify the cause, prescribe cough suppressants or expectorants, and recommend lifestyle changes for respiratory health.",R05 - Cough,DISCHARGED
+256,2021-03-24,15847.440245823502,264,Urgent,2021-04-12,Inconclusive,256,402,4,7,,,,DISCHARGED
+256,2020-10-27,24033.86381194272,215,Urgent,2020-10-31,Normal,9268,125,1,2,Painful or difficulty swallowing,Evaluation by a gastroenterologist for possible endoscopy and treatment of underlying esophageal issues.,"K20.9 - Esophagitis, unspecified",DISCHARGED
+257,2021-04-14,33811.6857725144,234,Elective,2021-04-28,Abnormal,257,129,4,22,,,,DISCHARGED
+258,2022-11-22,31911.129134091283,458,Urgent,2022-12-09,Normal,258,52,2,25,,,,DISCHARGED
+259,2021-09-30,15801.842288402857,226,Urgent,2021-10-28,Abnormal,259,171,0,13,,,,DISCHARGED
+260,2020-12-09,22815.891209293797,478,Urgent,2020-12-17,Abnormal,260,217,3,25,Difficulty in starting or stopping urine flow,"Urological evaluation, possible medication, and lifestyle modifications",N39.3 - Stress incontinence,DISCHARGED
+261,2023-03-29,26525.99380537169,204,Urgent,2023-04-22,Abnormal,261,159,4,8,Pain or discomfort in the lower abdomen,Gynecological or urological examination for potential causes and treatment options.,"N94.6 - Dyspareunia, unspecified",DISCHARGED
+262,2019-03-08,22985.616664913257,366,Urgent,2019-03-25,Inconclusive,262,197,3,28,,,,DISCHARGED
+263,2023-08-24,39573.52145151389,196,Emergency,2023-09-21,Inconclusive,263,415,0,7,,,,DISCHARGED
+264,2021-12-23,37246.81915431043,294,Elective,2022-01-07,Normal,264,246,4,16,,,,DISCHARGED
+264,2022-09-04,18258.38213425475,476,Elective,2022-09-11,Inconclusive,7455,323,3,22,Burning sensation during urination,"Urinalysis, assessment for urinary tract infection, and prescription of antibiotics if confirmed.","N39.0 - Urinary tract infection, site not specified",DISCHARGED
+265,2022-12-08,49359.79206170607,462,Emergency,2022-12-16,Abnormal,265,438,3,22,,,,DISCHARGED
+266,2022-07-10,42621.44964684069,297,Urgent,2022-07-28,Inconclusive,266,202,4,23,,,,DISCHARGED
+267,2021-03-27,23660.216628296115,280,Elective,2021-04-07,Normal,267,183,0,15,,,,DISCHARGED
+268,2021-12-23,35791.956328527325,238,Urgent,2022-01-10,Inconclusive,268,122,3,9,,,,DISCHARGED
+269,2022-08-08,43882.56194900586,374,Elective,2022-08-14,Abnormal,269,400,2,20,Muscle weakness,"Physical therapy, strength training, and addressing underlying causes such as neuromuscular disorders or nutritional deficiencies.",M62.81 - Other specified disorders of muscle (Muscle weakness),DISCHARGED
+270,2022-05-23,22979.213540298944,216,Emergency,2022-06-11,Abnormal,270,254,4,9,,,,DISCHARGED
+271,2021-09-19,37360.639585599776,135,Elective,2021-09-29,Normal,271,293,1,24,,,,DISCHARGED
+272,2022-05-16,40757.910944602416,303,Urgent,2022-06-09,Inconclusive,272,279,1,24,,,,DISCHARGED
+273,2023-01-27,23331.281203322746,225,Elective,,Abnormal,273,324,0,23,,,,OPEN
+274,2020-12-14,6628.356138570429,152,Elective,2020-12-16,Abnormal,274,371,2,5,,,,DISCHARGED
+275,2020-09-26,12470.76959830422,444,Emergency,2020-10-18,Abnormal,275,97,3,21,Acid reflux,"Lifestyle changes (diet modification, weight management), antacids, and medications to reduce stomach acid. Endoscopy may be performed to assess for complications. Regular follow-up to manage symptoms and monitor for any worsening.",K21.9 - Gastro-esophageal reflux disease without esophagitis,DISCHARGED
+276,2022-02-24,7364.750960595123,270,Urgent,2022-03-05,Inconclusive,276,197,1,16,Persistent cough with chest pain,"Investigation for underlying respiratory conditions, antibiotics if necessary, and symptomatic relief with cough suppressants. Evaluation for potential cardiac issues may also be considered.","J44.9 - Chronic obstructive pulmonary disease, unspecified",DISCHARGED
+277,2022-06-02,1939.3191021634184,454,Elective,2022-06-18,Normal,277,469,0,28,,,,DISCHARGED
+277,2022-12-31,36463.28133462362,220,Urgent,2023-01-25,Inconclusive,2408,394,2,15,,,,DISCHARGED
+278,2020-01-30,4002.824156525608,425,Urgent,2020-02-01,Inconclusive,278,239,2,14,,,,DISCHARGED
+279,2022-06-08,28394.39906646661,442,Emergency,2022-07-08,Normal,279,143,0,21,Frequent urge to urinate and immediate need,Treat underlying urinary tract infections or bladder issues. Recommend lifestyle modifications and medications as appropriate.,"N39.0 - Urinary tract infection, site not specified",DISCHARGED
+280,2023-09-01,47295.55751295883,189,Emergency,2023-09-07,Normal,280,96,0,13,,,,DISCHARGED
+281,2022-06-16,13749.968280129424,487,Emergency,2022-06-24,Normal,281,200,3,3,,,,DISCHARGED
+282,2019-02-13,42550.621840623455,119,Urgent,2019-02-23,Abnormal,282,123,0,3,Sudden weight gain,"Diet and exercise adjustments, managing underlying health conditions",Z71.3 - Dietary counseling and surveillance,DISCHARGED
+283,2020-08-27,42182.74976501221,356,Elective,2020-09-17,Normal,283,186,3,29,,,,DISCHARGED
+284,2018-12-15,5901.145156327686,104,Urgent,2018-12-19,Inconclusive,284,325,3,1,,,,DISCHARGED
+285,2018-12-10,10333.001823102266,184,Urgent,2018-12-22,Inconclusive,285,463,4,28,,,,DISCHARGED
+286,2021-11-06,7164.88617166191,130,Urgent,2021-11-25,Normal,286,348,2,10,,,,DISCHARGED
+287,2020-07-18,15622.693687190786,485,Elective,2020-07-22,Abnormal,287,258,2,29,,,,DISCHARGED
+287,2019-02-10,3167.4111565989388,201,Emergency,2019-02-25,Abnormal,5585,147,2,3,,,,DISCHARGED
+288,2020-05-31,20699.813436150755,218,Elective,2020-06-17,Inconclusive,288,251,4,20,,,,DISCHARGED
+289,2019-01-27,25420.21123802783,445,Urgent,2019-02-08,Abnormal,289,442,3,28,,,,DISCHARGED
+290,2018-12-15,17531.212779067297,111,Emergency,2018-12-28,Inconclusive,290,419,3,27,,,,DISCHARGED
+291,2019-04-12,17743.96851930109,119,Emergency,2019-04-25,Abnormal,291,402,0,20,Recurrent headaches and light sensitivity,"Pain relievers, lifestyle modifications, and investigation for potential migraine triggers. Monitor for headache frequency and adjust treatment.","G43.9 - Migraine, unspecified",DISCHARGED
+292,2020-10-31,45477.90913864933,482,Emergency,2020-11-27,Normal,292,345,4,15,,,,DISCHARGED
+293,2023-04-16,26633.450415065217,105,Emergency,2023-05-08,Inconclusive,293,450,0,20,,,,DISCHARGED
+294,2022-11-09,41995.872277153765,362,Urgent,2022-11-20,Normal,294,146,4,3,,,,DISCHARGED
+295,2019-04-12,29696.19164140571,425,Elective,2019-05-08,Normal,295,147,0,0,Persistent pain in the heels,"Orthopedic evaluation, imaging studies, and possible physical therapy or pain management",M25.50 - Pain in unspecified joint,DISCHARGED
+295,2022-11-06,49234.3216039978,302,Urgent,2022-11-28,Inconclusive,7747,351,1,29,Depression,"Therapy (cognitive-behavioral therapy, psychotherapy) and medications (antidepressants) to address mood disorders. Lifestyle changes and regular follow-up to assess mental health and adjust treatment.","F32.9 - Major depressive disorder, single episode, unspecified",DISCHARGED
+296,2021-03-02,10033.766921269436,347,Urgent,2021-03-07,Abnormal,296,198,2,25,Joint swelling and redness,"Evaluate for arthritis or other inflammatory conditions, prescribe anti-inflammatory medications, and recommend joint protection strategies.","M06.9 - Rheumatoid arthritis, unspecified",DISCHARGED
+297,2019-09-19,41417.84433902557,230,Elective,2019-10-18,Abnormal,297,307,2,23,,,,DISCHARGED
+298,2020-03-06,16592.012152966505,223,Emergency,2020-03-22,Abnormal,298,488,3,18,Frequent muscle cramps and weakness,"Electrolyte panel, assessment for nutritional deficiencies, and prescription of supplements or dietary changes.",E87.0 - Hyperosmolarity and hypernatremia,DISCHARGED
+299,2021-08-18,7858.398730971636,199,Emergency,2021-09-09,Abnormal,299,416,1,1,,,,DISCHARGED
+300,2021-10-02,8487.438712109812,497,Elective,2021-10-15,Inconclusive,300,423,2,8,,,,DISCHARGED
+301,2021-09-19,32142.99757357748,420,Elective,2021-09-28,Normal,301,127,3,22,,,,DISCHARGED
+301,2021-12-15,17594.974880421043,464,Urgent,2021-12-26,Normal,5445,38,1,24,,,,DISCHARGED
+302,2019-07-03,43311.75941534955,432,Emergency,2019-07-21,Normal,302,337,2,12,,,,DISCHARGED
+303,2020-01-02,26419.324812573923,483,Emergency,2020-01-30,Inconclusive,303,359,0,17,,,,DISCHARGED
+304,2019-04-27,11548.830510952335,162,Elective,2019-05-16,Normal,304,128,4,15,Feeling of tightness and heaviness in the chest,"Assessment for possible cardiac issues, imaging studies, and appropriate medications.",I25.10 - Atherosclerotic heart disease of native coronary artery without angina pectoris,DISCHARGED
+305,2018-11-14,27593.64508218064,161,Elective,2018-12-01,Abnormal,305,266,1,15,,,,DISCHARGED
+306,2023-07-02,8129.35849870258,436,Emergency,,Abnormal,306,475,3,24,,,,OPEN
+307,2021-12-10,44941.23044388389,485,Emergency,2021-12-12,Inconclusive,307,440,1,9,Throbbing headache on one side of the head,"Assessment for migraines, lifestyle modifications, and prescription of migraine-specific medications.",R11.0 - Nausea,DISCHARGED
+308,2019-04-25,18364.414653784555,288,Elective,2019-05-20,Abnormal,308,472,3,8,,,,DISCHARGED
+309,2019-11-12,42007.24435061608,440,Emergency,2019-12-07,Normal,309,433,1,10,,,,DISCHARGED
+310,2022-06-24,34747.27007791632,133,Emergency,2022-07-03,Inconclusive,310,150,3,24,,,,DISCHARGED
+311,2023-06-14,4740.109026437096,425,Emergency,,Abnormal,311,414,2,25,,,,OPEN
+312,2019-09-11,31600.77207749116,237,Emergency,2019-09-21,Normal,312,477,0,28,Unexplained lumps or bumps on the body,"Investigation for underlying causes, such as cysts, tumors, or infections. Treatment may involve observation, removal, or other medical interventions.","N40.9 - Hyperplasia of prostate, unspecified",DISCHARGED
+312,2023-10-30,49872.58407396083,210,Urgent,2023-11-19,Abnormal,2030,297,2,25,,,,DISCHARGED
+313,2020-03-15,25429.83077727948,104,Elective,2020-04-11,Abnormal,313,98,0,3,,,,DISCHARGED
+313,2018-12-29,13718.963947484735,429,Urgent,2019-01-10,Inconclusive,3144,262,2,9,Persistent bad breath,"Dental hygiene measures, treatment of underlying dental or oral conditions, and lifestyle changes.","K02.9 - Dental caries, unspecified",DISCHARGED
+314,2023-07-10,44724.88270722428,114,Emergency,2023-08-04,Abnormal,314,251,2,2,,,,DISCHARGED
+315,2023-09-06,29673.008474633425,253,Urgent,2023-09-30,Abnormal,315,143,1,5,,,,DISCHARGED
+316,2022-12-25,46868.40818401109,244,Urgent,2022-12-31,Normal,316,345,4,2,Severe headache and dizziness,"Immediate medical attention, diagnostic tests to identify the cause, and appropriate interventions based on the diagnosis.","K92.9 - Disease of the digestive system, unspecified",DISCHARGED
+317,2021-10-24,14496.083089014775,458,Elective,2021-11-12,Inconclusive,317,111,3,26,,,,DISCHARGED
+318,2020-03-19,36496.77564422509,286,Elective,2020-04-05,Normal,318,499,3,8,,,,DISCHARGED
+318,2023-04-26,10949.732176868753,199,Urgent,2023-05-11,Abnormal,4102,59,3,2,,,,DISCHARGED
+319,2021-01-10,6850.97280044338,270,Elective,2021-01-20,Inconclusive,319,368,0,17,,,,DISCHARGED
+319,2022-06-25,25098.403979328043,380,Emergency,2022-07-06,Normal,4879,1,3,7,Coughing up blood,"Conduct imaging tests to identify the source, prescribe antibiotics or other appropriate medications, and refer for further specialized care.","R07.9 - Chest pain, unspecified",DISCHARGED
+320,2021-08-28,1256.479071739218,265,Urgent,2021-09-22,Abnormal,320,384,3,21,,,,DISCHARGED
+321,2021-05-06,9731.395318301362,109,Elective,2021-05-13,Inconclusive,321,303,1,7,,,,DISCHARGED
+322,2023-07-06,11610.39348971673,390,Urgent,,Abnormal,322,253,2,14,,,,OPEN
+323,2023-02-22,21859.77342142722,207,Urgent,2023-03-18,Normal,323,139,3,12,,,,DISCHARGED
+324,2020-09-19,26442.358750239266,442,Emergency,2020-10-18,Abnormal,324,452,4,6,,,,DISCHARGED
+325,2019-08-20,12287.139440438472,384,Elective,2019-09-07,Inconclusive,325,36,3,18,,,,DISCHARGED
+326,2020-05-09,40449.84643340579,411,Emergency,2020-06-05,Normal,326,159,0,7,,,,DISCHARGED
+327,2018-11-25,35939.431931536754,324,Emergency,2018-12-17,Normal,327,8,0,9,Impaired coordination,"Physical therapy, lifestyle modifications, and addressing underlying causes such as neurological conditions or medication side effects.","G25.9 - Extrapyramidal and movement disorder, unspecified",DISCHARGED
+327,2023-09-05,38471.19575373122,245,Elective,2023-09-09,Abnormal,7987,232,0,16,,,,DISCHARGED
+328,2021-11-12,14230.466490795783,357,Elective,2021-11-28,Normal,328,98,3,0,Gastroesophageal reflux disease (GERD),"Lifestyle changes (diet, weight management), medications to reduce stomach acid, and, if necessary, surgical interventions. Endoscopy may be performed to assess for complications. Regular follow-up to manage symptoms and monitor for any worsening.",K21.9 - Gastro-esophageal reflux disease without esophagitis,DISCHARGED
+329,2022-08-27,3380.7723809302533,153,Elective,2022-09-13,Inconclusive,329,146,1,12,Difficulty in opening the mouth wide,"Physical therapy, medications for underlying causes, and lifestyle modifications. Referral to specialists, such as a dentist or oral surgeon, may be necessary.","K08.9 - Disorder of teeth and supporting structures, unspecified",DISCHARGED
+330,2020-06-07,37081.46098786112,283,Emergency,2020-06-11,Inconclusive,330,303,4,28,Persistent shoulder pain,"Physical therapy, pain management, and imaging studies if necessary","M54.9 - Dorsalgia, unspecified",DISCHARGED
+331,2020-03-15,22268.034662054877,315,Urgent,2020-04-04,Inconclusive,331,207,3,25,,,,DISCHARGED
+331,2022-09-07,24034.51877562933,192,Urgent,2022-09-12,Inconclusive,7077,130,1,12,,,,DISCHARGED
+332,2023-07-28,37744.299585288834,471,Elective,2023-07-29,Abnormal,332,403,1,23,,,,DISCHARGED
+333,2023-06-29,33399.46560693334,274,Urgent,,Abnormal,333,151,3,15,,,,OPEN
+334,2022-05-21,34173.02524058562,353,Elective,2022-06-04,Abnormal,334,53,3,28,Excessive gas and belching,"Dietary changes, medications for gastrointestinal conditions, and lifestyle modifications.",K58 - Irritable bowel syndrome,DISCHARGED
+335,2020-09-15,45825.97889539125,311,Urgent,2020-09-25,Normal,335,119,1,8,,,,DISCHARGED
+336,2022-10-29,30203.557649485752,490,Emergency,2022-11-20,Inconclusive,336,160,1,9,,,,DISCHARGED
+337,2020-01-23,24305.53370218853,135,Urgent,2020-01-28,Inconclusive,337,407,1,5,,,,DISCHARGED
+338,2022-03-29,45444.29373533064,368,Elective,2022-04-21,Abnormal,338,115,3,4,Vision changes and eye pain,"Ophthalmic evaluation, prescription glasses or contacts, and medication for eye pain. Treat underlying eye conditions.",H52.9 - Unspecified disorder of refraction and accommodation,DISCHARGED
+339,2021-02-04,2534.7004700955627,284,Elective,2021-02-22,Inconclusive,339,74,1,1,Double vision,"Correction of underlying vision issues, eye exercises, or surgery in severe cases",H52.9 - Unspecified visual loss,DISCHARGED
+340,2019-02-07,27676.337232617487,242,Urgent,2019-02-22,Normal,340,112,0,10,,,,DISCHARGED
+341,2018-12-08,5674.214337465009,209,Urgent,2018-12-15,Abnormal,341,455,3,8,Persistent itchy skin,"Topical creams, antihistamines, and identification of potential allergens. Monitor for improvement in skin condition and adjust treatment as necessary.","L20.9 - Atopic dermatitis, unspecified",DISCHARGED
+342,2019-12-11,43475.28509858285,404,Elective,2019-12-13,Abnormal,342,419,0,5,Chest pain,"Emergency evaluation to rule out cardiac issues. ECG, stress tests, and imaging studies to assess heart function. Treatment may include medications for angina or interventions such as angioplasty. Lifestyle changes and regular cardiac monitoring are recommended.","I20.9 - Angina pectoris, unspecified",DISCHARGED
+343,2019-07-30,7237.040594808773,442,Emergency,2019-08-28,Normal,343,421,2,7,,,,DISCHARGED
+344,2021-10-08,45537.19439445536,110,Urgent,2021-11-01,Normal,344,103,3,8,,,,DISCHARGED
+345,2021-10-02,37113.07025273272,226,Elective,2021-10-07,Inconclusive,345,339,2,8,,,,DISCHARGED
+346,2023-03-29,30730.893293449484,400,Urgent,,Inconclusive,346,253,1,7,,,,OPEN
+347,2022-02-06,22773.131100555293,433,Emergency,2022-02-21,Normal,347,226,1,11,,,,DISCHARGED
+348,2021-11-25,31303.64786842636,116,Elective,2021-12-24,Abnormal,348,111,4,25,,,,DISCHARGED
+348,2021-04-15,8270.489262945997,362,Elective,2021-05-09,Normal,9482,472,1,7,Persistent backache,"Physical therapy, pain management, and addressing underlying musculoskeletal issues",M54.5 - Low back pain,DISCHARGED
+349,2020-01-02,37527.711514253766,247,Urgent,2020-01-27,Inconclusive,349,98,2,2,Patient reports a history of frequent urinary tract infections.,Prescribe antibiotics for current infection and provide guidance on preventive measures.,"N39.0 - Urinary tract infection, site not specified",DISCHARGED
+349,2021-07-26,12372.907407008051,196,Emergency,2021-07-29,Normal,3087,152,1,12,,,,DISCHARGED
+350,2022-06-07,29986.11627858563,439,Emergency,2022-06-10,Inconclusive,350,348,3,18,,,,DISCHARGED
+351,2023-06-10,23360.65861318663,460,Elective,,Inconclusive,351,401,1,1,"Patient describes a sudden, severe pain in the hip.",Assess for musculoskeletal issues or possible injury; prescribe pain relievers and recommend physical therapy.,"M19.9 - Osteoarthritis, unspecified",OPEN
+352,2022-04-15,27065.747046561937,275,Elective,2022-05-12,Normal,352,383,4,16,,,,DISCHARGED
+353,2019-07-29,34465.82487563732,361,Emergency,2019-08-27,Inconclusive,353,365,1,15,,,,DISCHARGED
+354,2019-02-02,36439.07844953238,303,Emergency,2019-02-05,Abnormal,354,337,2,3,Feeling of a lump in the nose,"ENT evaluation, possible imaging studies, and treatment for underlying causes","H93.9 - Disorder of ear, unspecified",DISCHARGED
+355,2023-05-19,46161.70793060004,278,Elective,2023-06-13,Abnormal,355,193,2,17,,,,DISCHARGED
+356,2022-10-14,48192.6486063671,490,Urgent,2022-11-03,Inconclusive,356,309,1,13,,,,DISCHARGED
+357,2022-07-24,5061.5932847128415,249,Emergency,2022-07-28,Normal,357,162,2,29,,,,DISCHARGED
+358,2020-09-14,11784.94142268194,176,Elective,2020-09-27,Abnormal,358,207,2,1,Increased sensitivity to light,"Management of underlying conditions, protective measures like sunglasses","H53.9 - Visual disturbances, unspecified",DISCHARGED
+359,2019-09-26,6442.96821664964,498,Urgent,2019-10-02,Inconclusive,359,444,4,12,,,,DISCHARGED
+360,2019-06-13,13591.04308748773,240,Emergency,2019-07-02,Inconclusive,360,168,3,26,,,,DISCHARGED
+361,2023-08-26,19710.535332992906,107,Emergency,2023-09-16,Inconclusive,361,483,4,26,,,,DISCHARGED
+362,2021-11-15,20846.38332202797,407,Elective,2021-11-21,Normal,362,160,0,20,,,,DISCHARGED
+362,2022-09-18,16965.96207064319,320,Elective,2022-10-06,Inconclusive,5565,67,4,19,,,,DISCHARGED
+362,2019-05-08,34732.26290846109,155,Urgent,2019-06-05,Normal,7564,288,1,16,"Persistent, non-productive cough","Chest X-ray, assessment for respiratory conditions, and prescription of cough suppressants or other appropriate treatments.","J20.9 - Acute bronchitis, unspecified",DISCHARGED
+362,2023-05-23,6711.307078454929,236,Elective,2023-05-24,Normal,9878,397,3,14,Difficulty in opening the mouth wide,"Physical therapy, medications for underlying causes, and lifestyle modifications. Referral to specialists, such as a dentist or oral surgeon, may be necessary.","K08.9 - Disorder of teeth and supporting structures, unspecified",DISCHARGED
+363,2018-12-05,24261.16168217426,383,Urgent,2018-12-16,Normal,363,276,1,24,,,,DISCHARGED
+364,2019-08-01,43495.23034505423,493,Urgent,2019-08-23,Abnormal,364,303,0,29,,,,DISCHARGED
+365,2023-06-26,34698.50261708388,338,Urgent,,Inconclusive,365,403,3,19,,,,OPEN
+366,2020-06-14,18524.74395050052,115,Elective,2020-06-28,Normal,366,383,2,4,,,,DISCHARGED
+367,2021-05-27,17061.046663657253,357,Urgent,2021-06-12,Abnormal,367,391,4,6,,,,DISCHARGED
+368,2023-04-25,3535.011881247826,130,Elective,,Abnormal,368,134,1,17,,,,OPEN
+369,2020-11-24,31359.518931029103,262,Urgent,2020-12-17,Abnormal,369,194,0,23,Sudden onset of severe abdominal cramps and diarrhea,"Evaluation for gastrointestinal infection or inflammation, supportive care, and anti-diarrheal medications.","K52.9 - Noninfective gastroenteritis and colitis, unspecified",DISCHARGED
+370,2021-05-20,37419.01662386105,496,Elective,2021-06-08,Inconclusive,370,400,2,10,,,,DISCHARGED
+371,2021-06-03,22697.41582654181,447,Emergency,2021-06-20,Inconclusive,371,127,4,17,,,,DISCHARGED
+372,2019-10-12,20649.3872071603,246,Urgent,2019-10-17,Abnormal,372,32,2,26,,,,DISCHARGED
+373,2019-02-10,29737.635840160445,275,Elective,2019-02-16,Abnormal,373,175,4,25,,,,DISCHARGED
+374,2023-07-04,44019.07744764769,111,Urgent,2023-07-15,Inconclusive,374,459,3,4,Memory loss and confusion,"Cognitive assessments, medication management, and lifestyle changes. Identify and address the underlying cause of cognitive decline.",F01.50 - Vascular dementia without behavioral disturbance,DISCHARGED
+375,2020-05-30,21864.01000742826,406,Elective,2020-06-15,Inconclusive,375,442,2,12,Fever and chills,"Identification and treatment of underlying infections or inflammatory conditions, antipyretic medications, and supportive care.","R50.9 - Fever, unspecified",DISCHARGED
+376,2022-02-10,15469.681276723895,305,Elective,2022-03-06,Abnormal,376,370,2,27,,,,DISCHARGED
+377,2023-09-02,27667.126598927283,252,Urgent,,Abnormal,377,469,2,17,,,,OPEN
+378,2022-04-17,26172.07906359765,155,Emergency,2022-05-04,Inconclusive,378,374,3,1,,,,DISCHARGED
+379,2020-08-25,44643.05436145811,152,Elective,2020-09-06,Inconclusive,379,21,0,19,,,,DISCHARGED
+380,2021-05-24,39533.37820142007,315,Urgent,2021-06-13,Normal,380,237,4,3,Urinary incontinence,"Pelvic floor exercises, lifestyle modifications, and medications. Further evaluation for underlying causes such as bladder issues or nerve dysfunction. Regular follow-up to assess improvement and adjust treatment.",N39.3 - Stress incontinence,DISCHARGED
+381,2022-01-20,29878.881332256024,479,Elective,2022-01-22,Abnormal,381,157,2,12,,,,DISCHARGED
+382,2023-07-04,34386.58635397911,462,Elective,2023-07-26,Normal,382,37,3,23,,,,DISCHARGED
+383,2023-08-01,44655.69907542223,363,Emergency,2023-08-16,Inconclusive,383,229,0,28,,,,DISCHARGED
+384,2021-05-07,29272.274469788208,153,Emergency,2021-05-19,Inconclusive,384,364,4,15,,,,DISCHARGED
+385,2020-12-05,24181.19275845464,394,Emergency,2020-12-18,Abnormal,385,50,3,5,,,,DISCHARGED
+386,2020-10-16,18089.133069620937,239,Emergency,2020-11-02,Normal,386,437,4,25,,,,DISCHARGED
+387,2021-03-30,2485.616432157961,145,Emergency,2021-04-17,Normal,387,263,2,7,,,,DISCHARGED
+388,2023-06-13,16118.166535916958,192,Urgent,2023-07-11,Abnormal,388,282,0,15,,,,DISCHARGED
+389,2023-03-11,21025.566735250803,142,Urgent,2023-04-01,Abnormal,389,26,3,12,,,,DISCHARGED
+390,2022-03-07,22624.00546071185,158,Emergency,2022-03-09,Normal,390,225,0,22,,,,DISCHARGED
+391,2023-09-10,4098.8542028788615,168,Elective,2023-09-18,Inconclusive,391,276,2,28,Sudden mood swings,"Psychiatric evaluation, counseling, and potential medications for mood stabilization. Monitor for changes in mood and adjust treatment as necessary.","F31.9 - Bipolar disorder, unspecified",DISCHARGED
+392,2022-06-12,19955.344980387046,379,Emergency,2022-06-13,Inconclusive,392,285,0,25,Sudden onset of facial swelling,"Emergency medical attention, allergy evaluation, and possible medication",T78.40 - Unspecified adverse effect of drug or medicament,DISCHARGED
+393,2019-11-21,10179.756432705788,126,Emergency,2019-12-09,Abnormal,393,96,0,3,,,,DISCHARGED
+394,2022-10-31,17185.194410454264,369,Emergency,2022-11-26,Normal,394,283,1,1,,,,DISCHARGED
+395,2023-04-11,5411.414545512917,270,Elective,,Normal,395,366,0,8,,,,OPEN
+395,2022-12-24,11866.015881332352,335,Emergency,2023-01-06,Abnormal,1051,447,4,17,,,,DISCHARGED
+396,2022-08-29,35307.19747887386,229,Urgent,2022-09-07,Abnormal,396,480,3,16,,,,DISCHARGED
+397,2022-01-26,10492.799553848816,497,Emergency,2022-02-06,Normal,397,452,1,7,,,,DISCHARGED
+398,2019-02-17,13271.716783215192,425,Elective,2019-02-27,Inconclusive,398,316,3,25,,,,DISCHARGED
+399,2019-02-23,7219.466253041419,483,Urgent,2019-03-06,Normal,399,303,3,14,,,,DISCHARGED
+400,2020-01-09,6098.460276413218,372,Urgent,2020-01-17,Normal,400,146,2,8,Unexplained weight loss,"Comprehensive physical examination, blood tests, and imaging studies to identify potential causes such as thyroid disorders, cancer, or malabsorption. Treatment focused on addressing the underlying condition. Regular monitoring of weight and overall health.",R63.4 - Abnormal weight loss,DISCHARGED
+401,2021-08-20,29285.344053736582,162,Emergency,2021-09-15,Abnormal,401,3,2,16,,,,DISCHARGED
+402,2023-03-17,35490.26267380252,403,Urgent,,Abnormal,402,34,1,22,,,,OPEN
+403,2021-02-14,28835.35019006271,205,Emergency,2021-02-24,Abnormal,403,191,2,1,,,,DISCHARGED
+404,2020-01-29,11300.527273565993,497,Urgent,2020-02-15,Abnormal,404,48,2,5,,,,DISCHARGED
+405,2022-12-07,15988.782443956656,353,Emergency,2022-12-29,Inconclusive,405,16,2,28,,,,DISCHARGED
+406,2021-06-17,30137.59626994503,196,Emergency,2021-07-04,Normal,406,171,3,26,,,,DISCHARGED
+407,2022-03-05,10045.003229310056,349,Urgent,2022-04-03,Normal,407,219,1,4,,,,DISCHARGED
+408,2020-10-22,48716.28910714937,476,Emergency,2020-11-19,Normal,408,157,3,16,"Sudden, severe back pain","Pain management medications, physical therapy, and potential surgical interventions based on the cause of the back pain.",M54.5 - Low back pain,DISCHARGED
+409,2022-04-27,47881.28110741898,144,Urgent,2022-05-12,Abnormal,409,476,4,1,,,,DISCHARGED
+410,2023-07-08,31587.212506815024,406,Urgent,2023-07-17,Abnormal,410,45,3,17,,,,DISCHARGED
+411,2019-07-06,19425.9678150406,257,Emergency,2019-07-25,Normal,411,372,4,9,,,,DISCHARGED
+412,2023-09-03,38734.81354183516,259,Elective,,Abnormal,412,5,0,9,,,,OPEN
+413,2019-03-07,39757.64872636877,330,Elective,2019-03-20,Normal,413,98,0,5,,,,DISCHARGED
+414,2019-06-24,9199.668301340776,291,Elective,2019-07-09,Abnormal,414,379,4,26,,,,DISCHARGED
+414,2022-08-21,11786.019631084911,210,Elective,2022-08-28,Abnormal,3866,232,4,11,Difficulty in swallowing,"Diagnostic tests to identify the cause. Treat with medications, therapy, or surgery depending on the underlying issue.",R53.81 - Other malaise,DISCHARGED
+415,2022-10-17,22111.45567806985,334,Emergency,2022-11-09,Abnormal,415,36,3,16,,,,DISCHARGED
+416,2023-09-16,11391.122160265388,180,Urgent,2023-09-27,Inconclusive,416,279,4,26,,,,DISCHARGED
+417,2021-03-09,33952.609194823075,407,Emergency,2021-04-08,Inconclusive,417,348,1,12,Sudden mood swings,"Psychiatric evaluation, counseling, and potential medications for mood stabilization. Monitor for changes in mood and adjust treatment as necessary.","F31.9 - Bipolar disorder, unspecified",DISCHARGED
+418,2022-12-17,39875.2158788523,230,Elective,2023-01-11,Inconclusive,418,496,0,19,Abnormal hair loss,"Identification and treatment of the underlying cause, which may involve medications, lifestyle changes, or topical treatments.",N94.9 - Unspecified conditions associated with female genital organs and menstrual cycle,DISCHARGED
+418,2019-08-01,34302.73469258127,452,Urgent,2019-08-07,Normal,6495,301,0,27,,,,DISCHARGED
+419,2020-10-29,46133.54164833743,325,Elective,2020-11-08,Inconclusive,419,180,4,15,,,,DISCHARGED
+420,2020-02-13,19528.40176294773,268,Elective,2020-02-20,Inconclusive,420,94,2,9,,,,DISCHARGED
+421,2023-03-10,45925.07177264269,224,Elective,,Abnormal,421,98,2,26,Frequent urge to urinate and immediate need,Treat underlying urinary tract infections or bladder issues. Recommend lifestyle modifications and medications as appropriate.,"N39.0 - Urinary tract infection, site not specified",OPEN
+421,2019-09-14,46700.05126801022,272,Elective,2019-10-03,Inconclusive,3580,187,4,20,Speech difficulties,"Speech therapy, medications, and addressing underlying causes such as stroke, neurological conditions, or vocal cord issues.","R47.9 - Speech disturbance, unspecified",DISCHARGED
+422,2023-10-11,18272.82553900976,359,Emergency,2023-10-27,Abnormal,422,480,1,1,,,,DISCHARGED
+423,2022-10-31,32052.22463067412,213,Emergency,2022-11-16,Abnormal,423,115,2,1,,,,DISCHARGED
+424,2019-02-09,18605.860442632416,433,Emergency,2019-02-25,Normal,424,190,4,22,,,,DISCHARGED
+425,2022-03-06,45565.74980582937,340,Elective,2022-03-29,Inconclusive,425,252,1,6,Persistent metallic taste in the mouth,"Oral examination, assessment for dental issues, and treatment of underlying causes.",K08.8 - Other specified disorders of teeth and supporting structures,DISCHARGED
+426,2022-02-27,49213.851670692,406,Elective,2022-03-21,Inconclusive,426,468,1,5,,,,DISCHARGED
+427,2019-12-12,41767.21232826044,286,Emergency,2019-12-16,Inconclusive,427,415,3,0,,,,DISCHARGED
+428,2022-01-27,28158.32776555694,374,Urgent,2022-02-15,Abnormal,428,470,1,11,,,,DISCHARGED
+429,2022-04-14,23888.35667902367,336,Urgent,2022-04-19,Abnormal,429,160,2,12,,,,DISCHARGED
+430,2023-04-29,3991.755828825399,252,Elective,2023-05-18,Abnormal,430,255,2,11,,,,DISCHARGED
+431,2023-09-04,22314.393944570365,386,Elective,2023-09-17,Abnormal,431,322,4,18,,,,DISCHARGED
+432,2019-07-26,49619.86254685744,428,Elective,2019-08-25,Abnormal,432,127,4,8,,,,DISCHARGED
+433,2021-06-24,47695.93306826968,439,Emergency,2021-07-11,Inconclusive,433,17,1,9,,,,DISCHARGED
+434,2022-08-19,4377.60198677737,265,Elective,2022-09-09,Abnormal,434,280,0,16,,,,DISCHARGED
+435,2020-11-09,33919.88146222602,153,Elective,2020-11-17,Abnormal,435,489,3,17,,,,DISCHARGED
+436,2021-01-19,26017.318073241207,264,Urgent,2021-02-14,Inconclusive,436,222,0,7,,,,DISCHARGED
+437,2020-08-05,24371.732446723752,234,Emergency,2020-08-13,Normal,437,53,1,6,,,,DISCHARGED
+437,2020-09-23,31717.16699091609,398,Urgent,2020-10-19,Abnormal,2180,57,1,8,Persistent soreness in the throat,"Throat lozenges, antibiotics for bacterial infections, and lifestyle changes. Investigate and treat the underlying cause.","J02.9 - Acute pharyngitis, unspecified",DISCHARGED
+438,2022-04-02,12723.420482916645,174,Elective,2022-04-09,Inconclusive,438,322,0,9,,,,DISCHARGED
+439,2023-02-05,4433.950956325497,445,Emergency,2023-02-18,Abnormal,439,359,3,11,,,,DISCHARGED
+440,2019-09-29,6849.015274052991,110,Urgent,2019-10-24,Inconclusive,440,173,0,14,Skin rash,"Topical creams or ointments, antihistamines, and identification and avoidance of triggers. Further testing may be done to determine underlying causes such as allergies or autoimmune conditions. Regular follow-up to assess rash resolution and manage any flare-ups.","L30.9 - Dermatitis, unspecified",DISCHARGED
+441,2021-02-07,17219.17249139119,101,Urgent,2021-02-21,Abnormal,441,279,4,14,,,,DISCHARGED
+442,2020-06-21,13137.632496612798,145,Urgent,2020-07-20,Abnormal,442,113,2,27,Intense head discomfort and queasiness,Prescription drugs for alleviating pain and anti-nausea medications. Identify and tackle the root cause.,"R52.9 - Pain, unspecified",DISCHARGED
+443,2022-07-06,49528.92118252973,382,Elective,2022-07-13,Inconclusive,443,287,4,3,,,,DISCHARGED
+444,2021-05-05,39734.99511709112,496,Emergency,2021-05-14,Abnormal,444,430,2,3,,,,DISCHARGED
+444,2020-07-01,38587.5803444483,150,Emergency,2020-07-17,Normal,3315,341,1,22,,,,DISCHARGED
+445,2020-08-26,1926.8812784193387,485,Urgent,2020-09-19,Normal,445,150,3,0,Bowel irregularities,"Dietary changes, fiber supplements, and medications to regulate bowel movements. Further testing for underlying conditions such as inflammatory bowel disease. Regular follow-up to assess bowel function and adjust treatment.",K58.9 - Irritable bowel syndrome without diarrhea,DISCHARGED

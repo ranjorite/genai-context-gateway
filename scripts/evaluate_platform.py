@@ -15,7 +15,8 @@ from genai_platform.rag.hospital_loader import load_hospital_dataset
 def main() -> int:
     root = Path(__file__).resolve().parents[1]
     golden_path = root / "data" / "golden_eval.json"
-    dataset_dir = root.parent / "realpython_materials" / "langchain-rag-app" / "data"
+    cloned_dir = root.parent / "realpython_materials" / "langchain-rag-app" / "data"
+    dataset_dir = cloned_dir if cloned_dir.exists() else root / "data" / "hospital"
 
     cases = json.loads(golden_path.read_text(encoding="utf-8"))
     app = create_app()

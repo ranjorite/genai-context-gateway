@@ -17,8 +17,10 @@ from genai_platform.rag.store import HybridContextStore
 
 
 def _setup_full_app(tmp_path: Path) -> TestClient:
-    dataset_dir = Path(__file__).resolve().parents[2] / "realpython_materials" / "langchain-rag-app" / "data"
-    assert dataset_dir.exists(), "Cloned Real Python dataset is required for QA validation."
+    root = Path(__file__).resolve().parents[1]
+    cloned_dir = root.parent / "realpython_materials" / "langchain-rag-app" / "data"
+    dataset_dir = cloned_dir if cloned_dir.exists() else root / "data" / "hospital"
+    assert dataset_dir.exists(), "Hospital dataset is required for QA validation."
 
     store = HybridContextStore(storage_path=tmp_path / "qa_store.json")
     sql_store = StructuredSQLStore(db_path=tmp_path / "qa_structured.db")

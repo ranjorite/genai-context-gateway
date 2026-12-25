@@ -113,7 +113,9 @@ def test_langgraph_reference_agent_end_to_end(tmp_path: Path) -> None:
 
 
 def test_cloned_hospital_dataset_ingestion_and_query(tmp_path: Path) -> None:
-    dataset_dir = Path(__file__).resolve().parents[2] / "realpython_materials" / "langchain-rag-app" / "data"
+    root = Path(__file__).resolve().parents[1]
+    cloned_dir = root.parent / "realpython_materials" / "langchain-rag-app" / "data"
+    dataset_dir = cloned_dir if cloned_dir.exists() else root / "data" / "hospital"
     assert dataset_dir.exists()
 
     store = HybridContextStore(storage_path=tmp_path / "hospital_store.json")
