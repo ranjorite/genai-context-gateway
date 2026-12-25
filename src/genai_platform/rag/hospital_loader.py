@@ -39,7 +39,7 @@ def load_hospital_dataset(
 
     hospitals_path = data_dir / "hospitals.csv"
     if hospitals_path.exists():
-        with hospitals_path.open("r", encoding="utf-8") as f:
+        with hospitals_path.open("r", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 doc_id = f"hospital-{row['hospital_id']}"
                 text = f"Hospital {row['hospital_name']} (ID {row['hospital_id']}) operates in state {row['hospital_state']}."
@@ -54,7 +54,7 @@ def load_hospital_dataset(
 
     payers_path = data_dir / "payers.csv"
     if payers_path.exists():
-        with payers_path.open("r", encoding="utf-8") as f:
+        with payers_path.open("r", encoding="utf-8-sig") as f:
             for row in csv.DictReader(f):
                 doc_id = f"payer-{row['payer_id']}"
                 text = f"Insurance payer {row['payer_name']} (ID {row['payer_id']}) is an accepted healthcare payer."
@@ -69,7 +69,7 @@ def load_hospital_dataset(
 
     physicians_path = data_dir / "physicians.csv"
     if physicians_path.exists():
-        with physicians_path.open("r", encoding="utf-8") as f:
+        with physicians_path.open("r", encoding="utf-8-sig") as f:
             for idx, row in enumerate(csv.DictReader(f)):
                 if idx >= max_physicians:
                     break
@@ -89,7 +89,7 @@ def load_hospital_dataset(
 
     reviews_path = data_dir / "reviews.csv"
     if reviews_path.exists():
-        with reviews_path.open("r", encoding="utf-8") as f:
+        with reviews_path.open("r", encoding="utf-8-sig") as f:
             for idx, row in enumerate(csv.DictReader(f)):
                 if idx >= max_reviews:
                     break

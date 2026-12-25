@@ -82,7 +82,7 @@ class StructuredSQLStore:
 
         hospitals_csv = data_dir / "hospitals.csv"
         if hospitals_csv.exists():
-            with hospitals_csv.open("r", encoding="utf-8") as f:
+            with hospitals_csv.open("r", encoding="utf-8-sig") as f:
                 rows = [
                     (int(r["hospital_id"]), r["hospital_name"], r["hospital_state"])
                     for r in csv.DictReader(f)
@@ -95,7 +95,7 @@ class StructuredSQLStore:
 
         payers_csv = data_dir / "payers.csv"
         if payers_csv.exists():
-            with payers_csv.open("r", encoding="utf-8") as f:
+            with payers_csv.open("r", encoding="utf-8-sig") as f:
                 rows = [(int(r["payer_id"]), r["payer_name"]) for r in csv.DictReader(f)]
             cur.executemany(
                 "INSERT OR REPLACE INTO payers (payer_id, payer_name) VALUES (?, ?)",
@@ -105,7 +105,7 @@ class StructuredSQLStore:
 
         physicians_csv = data_dir / "physicians.csv"
         if physicians_csv.exists():
-            with physicians_csv.open("r", encoding="utf-8") as f:
+            with physicians_csv.open("r", encoding="utf-8-sig") as f:
                 rows = [
                     (
                         int(r["physician_id"]),
@@ -124,7 +124,7 @@ class StructuredSQLStore:
 
         visits_csv = data_dir / "visits.csv"
         if visits_csv.exists():
-            with visits_csv.open("r", encoding="utf-8") as f:
+            with visits_csv.open("r", encoding="utf-8-sig") as f:
                 rows = []
                 for idx, r in enumerate(csv.DictReader(f)):
                     if idx >= max_visits:
