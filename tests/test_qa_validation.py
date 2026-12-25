@@ -339,3 +339,19 @@ def test_qa_mcp_server_tools_and_abac(tmp_path: Path) -> None:
     payload = json.loads(sql_res["result"]["content"][0]["text"])
     assert payload["policy_applied"] == "ABAC_STATE_FILTER:CO"
     assert [r["hospital_state"] for r in payload["rows"]] == ["CO"]
+
+
+def test_qa_hospital_prefix_lookup_routes_to_sql(tmp_path: Path) -> None:
+    client = _setup_full_app(tmp_path)
+    headers = _login(client, "admin-cli", "local-admin-secret")
+    resp = client.post(
+        "/v1/agent/ask",
+        headers=headers,
+        json={"query": "can you share the hospital name starting with s"},
+    )
+    assert resp.status_code == 200
+    data = resp.json()
+    assert data["intent"] == "structured_sql"
+    assert "Smith, Edwards and Obrien" in data["answer"]
+    assert "Schultz-Powers" in data["answer"]
+    assert "Shea LLC" in data["answer"]

@@ -48,6 +48,15 @@ def _plan_sql_for_query(query: str) -> str:
             "FROM visits v JOIN payers p ON v.payer_id = p.payer_id "
             "GROUP BY p.payer_name ORDER BY visit_count DESC"
         )
+    start_match = re.search(r"starting with\s+['\"]?([a-z])['\"]?", q)
+    if start_match and "hospital" in q:
+        letter = start_match.group(1)
+        return (
+            f"SELECT hospital_name, hospital_state FROM hospitals "
+            f"WHERE LOWER(hospital_name) LIKE '{letter}%' ORDER BY hospital_name"
+        )
+    if ("list" in q or "which" in q or "name" in q) and "hospital" in q and "each state" not in q:
+        return "SELECT hospital_name, hospital_state FROM hospitals ORDER BY hospital_name"
     if "state" in q or "hospital" in q:
         return (
             "SELECT hospital_state, COUNT(hospital_id) AS hospital_count "
@@ -82,7 +91,22 @@ def build_reference_agent(
     def classify_intent(state: AgentState) -> AgentState:
         q = state["query"].lower()
         wants_wait = any(kw in q for kw in ("wait time", "shortest wait", "most available"))
-        wants_sql = any(kw in q for kw in ("average", "count", "how many", "billing", "total", "by state", "by payer"))
+        wants_sql = any(
+            kw in q
+            for kw in (
+                "average",
+                "count",
+                "how many",
+                "billing",
+                "total",
+                "by state",
+                "by payer",
+                "starting with",
+                "hospital name",
+                "list hospital",
+                "which hospital",
+            )
+        )
         wants_rag = any(kw in q for kw in ("review", "patient", "say about", "policy", "lineage", "authentication", "gateway"))
 
         if wants_wait:
